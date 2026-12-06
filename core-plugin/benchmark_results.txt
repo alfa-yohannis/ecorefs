@@ -1,0 +1,96 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-------------------< [0;36morg.ecorefs:ecorefs-ipfs-core[0;1m >--------------------[m
+[[1;34mINFO[m] [1mBuilding ecorefs-ipfs-core 1.0-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mecorefs-ipfs-core[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] skip non existing resourceDirectory /data2/projects/ecorefs/core-plugin/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.11.0:compile[m [1m(default-compile)[m @ [36mecorefs-ipfs-core[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module! :source
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 4 source files with javac [debug target 11] to target/classes
+[[1;33mWARNING[m] system modules path not set in conjunction with -source 11
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mecorefs-ipfs-core[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] skip non existing resourceDirectory /data2/projects/ecorefs/core-plugin/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.11.0:testCompile[m [1m(default-testCompile)[m @ [36mecorefs-ipfs-core[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module! :dependency
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 1 source file with javac [debug target 11] to target/test-classes
+[[1;33mWARNING[m] system modules path not set in conjunction with -source 11
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.1.2:test[m [1m(default-test)[m @ [36mecorefs-ipfs-core[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.pom
+Progress (1): 4.1 kBProgress (1): 4.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.pom (4.7 kB at 13 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.1.2/surefire-providers-3.1.2.pom
+Progress (1): 2.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.1.2/surefire-providers-3.1.2.pom (2.6 kB at 33 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.pom
+Progress (1): 2.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.pom (2.8 kB at 31 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.pom
+Progress (1): 3.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.pom (3.0 kB at 34 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar
+Progress (1): 2.3/27 kBProgress (1): 5.0/27 kBProgress (1): 7.7/27 kBProgress (1): 10/27 kB Progress (1): 13/27 kBProgress (1): 16/27 kBProgress (1): 19/27 kBProgress (1): 21/27 kBProgress (1): 24/27 kBProgress (1): 27 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.1.2/surefire-junit-platform-3.1.2.jar (27 kB at 312 kB/s)
+Progress (1): 2.3/169 kBProgress (1): 5.0/169 kBProgress (1): 7.7/169 kBProgress (1): 10/169 kB Progress (1): 14/169 kBProgress (1): 16/169 kBProgress (1): 19/169 kBProgress (1): 22/169 kBProgress (1): 25/169 kBProgress (1): 27/169 kBProgress (1): 30/169 kBProgress (1): 33/169 kBProgress (1): 36/169 kBProgress (1): 38/169 kBProgress (1): 41/169 kBProgress (1): 44/169 kBProgress (1): 47/169 kBProgress (1): 49/169 kBProgress (2): 49/169 kB | 2.3/18 kBProgress (2): 52/169 kB | 2.3/18 kBProgress (2): 52/169 kB | 5.0/18 kBProgress (2): 55/169 kB | 5.0/18 kBProgress (2): 55/169 kB | 7.7/18 kBProgress (2): 59/169 kB | 7.7/18 kBProgress (2): 59/169 kB | 10/18 kB Progress (2): 59/169 kB | 13/18 kBProgress (2): 59/169 kB | 16/18 kBProgress (2): 59/169 kB | 18 kB   Progress (2): 63/169 kB | 18 kBProgress (2): 67/169 kB | 18 kBProgress (2): 71/169 kB | 18 kBProgress (2): 75/169 kB | 18 kBProgress (2): 79/169 kB | 18 kBProgress (2): 83/169 kB | 18 kBProgress (2): 87/169 kB | 18 kBProgress (2): 92/169 kB | 18 kBProgress (2): 96/169 kB | 18 kBProgress (2): 100/169 kB | 18 kBProgress (2): 104/169 kB | 18 kBProgress (2): 108/169 kB | 18 kB                                Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.1.2/common-java5-3.1.2.jar (18 kB at 113 kB/s)
+Progress (1): 112/169 kBProgress (1): 116/169 kBProgress (1): 120/169 kBProgress (1): 122/169 kBProgress (1): 126/169 kBProgress (1): 131/169 kBProgress (1): 135/169 kBProgress (1): 139/169 kBProgress (1): 143/169 kBProgress (1): 147/169 kBProgress (1): 151/169 kBProgress (1): 155/169 kBProgress (1): 159/169 kBProgress (1): 163/169 kBProgress (1): 167/169 kBProgress (1): 169 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar (169 kB at 838 kB/s)
+Downloading from jitpack.io: https://jitpack.io/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.pom
+Progress (1): 3.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.pom (3.0 kB at 33 kB/s)
+Downloading from jitpack.io: https://jitpack.io/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.jar
+Progress (1): 3.8/184 kBProgress (1): 7.8/184 kBProgress (1): 12/184 kB Progress (1): 16/184 kBProgress (1): 20/184 kBProgress (1): 24/184 kBProgress (1): 28/184 kBProgress (1): 32/184 kBProgress (1): 37/184 kBProgress (1): 41/184 kBProgress (1): 45/184 kBProgress (1): 49/184 kBProgress (1): 53/184 kBProgress (1): 57/184 kBProgress (1): 61/184 kBProgress (1): 65/184 kBProgress (1): 69/184 kBProgress (1): 73/184 kBProgress (1): 77/184 kBProgress (1): 82/184 kBProgress (1): 86/184 kBProgress (1): 90/184 kBProgress (1): 94/184 kBProgress (1): 98/184 kBProgress (1): 102/184 kBProgress (1): 106/184 kBProgress (1): 110/184 kBProgress (1): 114/184 kBProgress (1): 118/184 kBProgress (1): 123/184 kBProgress (1): 127/184 kBProgress (1): 131/184 kBProgress (1): 135/184 kBProgress (1): 139/184 kBProgress (1): 143/184 kBProgress (1): 147/184 kBProgress (1): 151/184 kBProgress (1): 155/184 kBProgress (1): 159/184 kBProgress (1): 163/184 kBProgress (1): 168/184 kBProgress (1): 172/184 kBProgress (1): 176/184 kBProgress (1): 180/184 kBProgress (1): 184 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.10.0/junit-platform-launcher-1.10.0.jar (184 kB at 1.8 MB/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running org.ecorefs.ipfs.[1mPerformanceBenchmarkTest[m
+[[1;31mERROR[m] [1;31mTests [0;1mrun: [0;1m1[m, Failures: 0, [1;31mErrors: [0;1;31m1[m, Skipped: 0, Time elapsed: 0.060 s[1;31m <<< FAILURE![m -- in org.ecorefs.ipfs.[1mPerformanceBenchmarkTest[m
+[[1;31mERROR[m] org.ecorefs.ipfs.PerformanceBenchmarkTest -- Time elapsed: 0.060 s <<< ERROR!
+java.lang.RuntimeException: 
+Couldn't connect to IPFS daemon at http://127.0.0.1:5001/api/v0/version
+ Is IPFS running?
+	at io.ipfs.api.IPFS.get(IPFS.java:1148)
+	at io.ipfs.api.IPFS.retrieve(IPFS.java:1108)
+	at io.ipfs.api.IPFS.retrieveAndParse(IPFS.java:1065)
+	at io.ipfs.api.IPFS.version(IPFS.java:1003)
+	at io.ipfs.api.IPFS.<init>(IPFS.java:99)
+	at io.ipfs.api.IPFS.<init>(IPFS.java:70)
+	at io.ipfs.api.IPFS.<init>(IPFS.java:66)
+	at io.ipfs.api.IPFS.<init>(IPFS.java:62)
+	at org.ecorefs.ipfs.PerformanceBenchmarkTest.setup(PerformanceBenchmarkTest.java:27)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mErrors: [m
+[[1;31mERROR[m] [1;31m  PerformanceBenchmarkTest.setup:27 » Runtime Couldn't connect to IPFS daemon at http://127.0.0.1:5001/api/v0/version
+ Is IPFS running?[m
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mTests run: 1, Failures: 0, Errors: 1, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  3.595 s
+[[1;34mINFO[m] Finished at: 2026-03-21T21:59:54+07:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:3.1.2:test[m [1m(default-test)[m on project [36mecorefs-ipfs-core[m: [1;31m[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /data2/projects/ecorefs/core-plugin/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] [1;31mPlease refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

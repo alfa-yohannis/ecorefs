@@ -1,0 +1,4 @@
+rank,id,element_count,attribute_count,file_size_bytes,folder
+1,repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore,4100,6873,287443,/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/01_valueSets
+2,repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore,3743,9022,341506,/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/02_xhtml
+3,repo-ecore-all/data/jconlon/tracker/tracker/tags/REL-desktop.beta.0.7/com.verticon.oasis.xal.core.model/model/xal.ecore,3725,7889,351358,/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/03_xal

@@ -1,0 +1,88 @@
+> Task :trainbenchmark-config:compileJava UP-TO-DATE
+> Task :trainbenchmark-config:processResources NO-SOURCE
+> Task :trainbenchmark-config:classes UP-TO-DATE
+> Task :trainbenchmark-config:jar UP-TO-DATE
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.mwe2.runtime/2.25.0/org.eclipse.emf.mwe2.runtime-2.25.0.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.mwe2.plugins-parent/2.25.0/org.eclipse.emf.mwe2.plugins-parent-2.25.0.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.mwe2.parent/2.25.0/org.eclipse.emf.mwe2.parent-2.25.0.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.compiler.apt/1.3.1100/org.eclipse.jdt.compiler.apt-1.3.1100.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.compiler.tool/1.2.1000/org.eclipse.jdt.compiler.tool-1.2.1000.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.osgi/3.23.100/org.eclipse.osgi-3.23.100.pom
+Download https://repo.maven.apache.org/maven2/org/antlr/stringtemplate/3.2/stringtemplate-3.2.pom
+Download https://repo.maven.apache.org/maven2/com/google/guava/guava/30.1-jre/guava-30.1-jre.pom
+Download https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/30.1-jre/guava-parent-30.1-jre.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.osgi/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.osgi/3.24.100/org.eclipse.osgi-3.24.100.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.jobs/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.jobs/3.15.700/org.eclipse.core.jobs-3.15.700.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.registry/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.registry/3.12.600/org.eclipse.equinox.registry-3.12.600.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.preferences/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.preferences/3.12.100/org.eclipse.equinox.preferences-3.12.100.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.contenttype/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.contenttype/3.9.800/org.eclipse.core.contenttype-3.9.800.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.app/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.app/1.7.600/org.eclipse.equinox.app-1.7.600.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.filesystem/1.11.400/org.eclipse.core.filesystem-1.11.400.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.expressions/3.9.500/org.eclipse.core.expressions-3.9.500.pom
+Download https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.18.1/jna-5.18.1.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.45.0/ecj-3.45.0.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.debug/3.25.100/org.eclipse.jdt.debug-3.25.100.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.debug.core/3.23.200/org.eclipse.debug.core-3.23.200.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.variables/3.6.700/org.eclipse.core.variables-3.6.700.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.launching.macosx/3.6.400/org.eclipse.jdt.launching.macosx-3.6.400.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.debug.core/maven-metadata.xml
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.commands/3.12.500/org.eclipse.core.commands-3.12.500.pom
+Download https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.18.1/jna-platform-5.18.1.pom
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.codegen.ecore/2.45.0/org.eclipse.emf.codegen.ecore-2.45.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.codegen.ecore.xtext/1.8.0/org.eclipse.emf.codegen.ecore.xtext-1.8.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/xtext/org.eclipse.xtext.smap/2.26.0/org.eclipse.xtext.smap-2.26.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.ecore.xmi/2.40.0/org.eclipse.emf.ecore.xmi-2.40.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.launching.macosx/3.6.400/org.eclipse.jdt.launching.macosx-3.6.400.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.codegen/2.28.0/org.eclipse.emf.codegen-2.28.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.launching/3.24.100/org.eclipse.jdt.launching-3.24.100.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.ecore/2.42.0/org.eclipse.emf.ecore-2.42.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/xtext/org.eclipse.xtext.ecore/2.26.0/org.eclipse.xtext.ecore-2.26.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.debug/3.25.100/org.eclipse.jdt.debug-3.25.100.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.ecore.xcore/1.36.0/org.eclipse.emf.ecore.xcore-1.36.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.debug.core/3.23.200/org.eclipse.debug.core-3.23.200.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.core/3.45.0/org.eclipse.jdt.core-3.45.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.compiler.apt/1.3.1100/org.eclipse.jdt.compiler.apt-1.3.1100.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/xtext/org.eclipse.xtext.java/2.26.0/org.eclipse.xtext.java-2.26.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.resources/3.23.200/org.eclipse.core.resources-3.23.200.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.text/3.14.600/org.eclipse.text-3.14.600.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.expressions/3.9.500/org.eclipse.core.expressions-3.9.500.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/org.eclipse.jdt.compiler.tool/1.2.1000/org.eclipse.jdt.compiler.tool-1.2.1000.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.filesystem/1.11.400/org.eclipse.core.filesystem-1.11.400.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.variables/3.6.700/org.eclipse.core.variables-3.6.700.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.runtime/3.19.0/org.eclipse.core.runtime-3.19.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.common/2.45.0/org.eclipse.emf.common-2.45.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.jobs/3.15.700/org.eclipse.core.jobs-3.15.700.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.contenttype/3.9.800/org.eclipse.core.contenttype-3.9.800.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.preferences/3.12.100/org.eclipse.equinox.preferences-3.12.100.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.registry/3.12.600/org.eclipse.equinox.registry-3.12.600.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.equinox.app/1.7.600/org.eclipse.equinox.app-1.7.600.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/emf/org.eclipse.emf.mwe2.runtime/2.25.0/org.eclipse.emf.mwe2.runtime-2.25.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.core.commands/3.12.500/org.eclipse.core.commands-3.12.500.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/platform/org.eclipse.osgi/3.24.100/org.eclipse.osgi-3.24.100.jar
+Download https://repo.maven.apache.org/maven2/org/antlr/stringtemplate/3.2/stringtemplate-3.2.jar
+Download https://repo.maven.apache.org/maven2/com/google/guava/guava/30.1-jre/guava-30.1-jre.jar
+Download https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.18.1/jna-platform-5.18.1.jar
+Download https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.18.1/jna-5.18.1.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.45.0/ecj-3.45.0.jar
+Download https://repo.maven.apache.org/maven2/org/eclipse/xtend/org.eclipse.xtend.core/2.26.0/org.eclipse.xtend.core-2.26.0.jar
+> Task :trainbenchmark-format-emf-model:generateXtext FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':trainbenchmark-format-emf-model:generateXtext'.
+> org/eclipse/emf/mwe2/runtime/workflow/IWorkflowComponent has been compiled by a more recent version of the Java Runtime (class file version 61.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 30s
+3 actionable tasks: 1 executed, 2 up-to-date

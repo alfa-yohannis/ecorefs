@@ -56,11 +56,14 @@
         <configuration>
           <useUIHarness>false</useUIHarness>
           <useUIThread>false</useUIThread>
-          <argLine>-Xmx3g</argLine>
+          <argLine>-Xmx3g -Djdk.xml.maxGeneralEntitySizeLimit=0 -Djdk.xml.totalEntitySizeLimit=0 -Djdk.xml.entityExpansionLimit=0</argLine>
           <systemProperties>
             <modisco.repo>${modisco.repo}</modisco.repo>
             <modisco.output>${modisco.output}</modisco.output>
             <modisco.project>${modisco.project}</modisco.project>
+            <modisco.merged>${modisco.merged}</modisco.merged>
+            <modisco.fragmented.root>${modisco.fragmented.root}</modisco.fragmented.root>
+            <modisco.partition.output>${modisco.partition.output}</modisco.partition.output>
           </systemProperties>
         </configuration>
       </plugin>

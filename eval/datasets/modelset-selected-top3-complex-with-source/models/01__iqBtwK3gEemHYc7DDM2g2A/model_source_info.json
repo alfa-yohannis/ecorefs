@@ -1,0 +1,78 @@
+{
+  "selection": {
+    "rank": 1,
+    "metric": "xml_element_count (tie-breakers: attribute_count, file_size_bytes)",
+    "element_count": 12427,
+    "attribute_count": 27647,
+    "file_size_bytes": 1436396
+  },
+  "modelset_db": {
+    "dataset_db": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/datasets/dataset.genmymodel/data/genmymodel.db",
+    "model_id": "repo-genmymodel-uml/data/_iqBtwK3gEemHYc7DDM2g2A.xmi",
+    "model_row": {
+      "id": "repo-genmymodel-uml/data/_iqBtwK3gEemHYc7DDM2g2A.xmi",
+      "repo": "repo-genmymodel-uml",
+      "filename": "data/_iqBtwK3gEemHYc7DDM2g2A.xmi"
+    },
+    "metadata_raw": "application: api, category: computing, comment: \"models an api\", detail: high, domain: computer, quality: high, step: 2, subdomain: api, tags: api, tags: api, tags: api, type: domainmodel",
+    "metadata_json": {
+      "application": [
+        "api"
+      ],
+      "domain": [
+        "computer"
+      ],
+      "subdomain": [
+        "api"
+      ],
+      "step": [
+        "2"
+      ],
+      "comment": [
+        "\"models an api\""
+      ],
+      "detail": [
+        "high"
+      ],
+      "type": [
+        "domainmodel"
+      ],
+      "category": [
+        "computing"
+      ],
+      "tags": [
+        "api",
+        "api",
+        "api"
+      ],
+      "quality": [
+        "high"
+      ]
+    },
+    "repositories_table_count": 0,
+    "source_repository_url": null,
+    "source_repository_note": "No per-model repository URL available in repositories table of this release (count=0)."
+  },
+  "copied_artifacts": {
+    "raw_model_xmi": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/models/01__iqBtwK3gEemHYc7DDM2g2A/_iqBtwK3gEemHYc7DDM2g2A.xmi",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/models/01__iqBtwK3gEemHYc7DDM2g2A/_iqBtwK3gEemHYc7DDM2g2A.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/models/01__iqBtwK3gEemHYc7DDM2g2A/_iqBtwK3gEemHYc7DDM2g2A.json"
+  },
+  "original_paths": {
+    "raw_model_xmi": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-genmymodel-uml/data/_iqBtwK3gEemHYc7DDM2g2A.xmi",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/txt/repo-genmymodel-uml/data/_iqBtwK3gEemHYc7DDM2g2A.xmi/_iqBtwK3gEemHYc7DDM2g2A.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/graph/repo-genmymodel-uml/data/_iqBtwK3gEemHYc7DDM2g2A.xmi/_iqBtwK3gEemHYc7DDM2g2A.json"
+  },
+  "metamodel": {
+    "kind": "UML Ecore metamodel",
+    "nsURI": "http://www.eclipse.org/uml2/5.0.0/UML",
+    "metamodel_file": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/metamodel/UML.ecore",
+    "metamodel_source_path": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-ecore-all/data/alfa-ryano/org.eclipse.uml2.uml.cbp/model/UML.ecore",
+    "selection_note": "Matched by exact UML nsURI used by selected XMI models.",
+    "imported_packages_in_model": [
+      "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#/",
+      "pathmap://GENMYMODEL_LIBRARIES/GenMyModelPrimitiveTypes.library.uml#/"
+    ],
+    "unresolved_import_note": "Some imports are external URIs (e.g., OMG PrimitiveTypes.xmi, GenMyModel pathmap) and are not stored as direct files in ModelSet raw-data."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "selection": {
+    "rank": 1,
+    "metric": "xml_element_count (tie-breakers: attribute_count, file_size_bytes)",
+    "element_count": 4100,
+    "attribute_count": 6873,
+    "file_size_bytes": 287443
+  },
+  "modelset_db": {
+    "dataset_db": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/datasets/dataset.ecore/data/ecore.db",
+    "model_id": "repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore",
+    "model_row": {
+      "id": "repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore",
+      "repo": "repo-ecore-all",
+      "filename": "data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore"
+    },
+    "metadata_raw": "category: unknown",
+    "metadata_json": {
+      "category": [
+        "unknown"
+      ]
+    },
+    "repositories_table_count": 0,
+    "source_repository_url": null,
+    "source_repository_note": "No per-model repository URL available in repositories table of this release (count=0)."
+  },
+  "metamodel": {
+    "kind": "Ecore self-describing metamodel",
+    "ecore_namespace": "http://www.eclipse.org/emf/2002/Ecore",
+    "model_nsURI": "http:///fhiRCore/valueSets.ecore",
+    "root_package_name": "valueSets",
+    "note": "Each selected file is itself an Ecore metamodel instance (EPackage definitions)."
+  },
+  "copied_artifacts": {
+    "raw_model_ecore": "/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/01_valueSets/valueSets.ecore",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/01_valueSets/valueSets.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/01_valueSets/valueSets.json"
+  },
+  "original_paths": {
+    "raw_model_ecore": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/txt/repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore/valueSets.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/graph/repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore/valueSets.json"
+  }
+}

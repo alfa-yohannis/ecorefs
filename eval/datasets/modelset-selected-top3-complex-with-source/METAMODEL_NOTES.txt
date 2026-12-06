@@ -1,0 +1,15 @@
+Metamodel inclusion notes
+
+Selected models are UML XMI instances with namespace: http://www.eclipse.org/uml2/5.0.0/UML
+Included metamodel file: /data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/metamodel/UML.ecore
+Source in dataset: /data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-ecore-all/data/alfa-ryano/org.eclipse.uml2.uml.cbp/model/UML.ecore
+
+DB linkage findings:
+- dataset.genmymodel contains selected model rows (repo-genmymodel-uml).
+- dataset.ecore contains Ecore metamodel rows (repo-ecore-all).
+- No direct join mapping table populated between these datasets for per-model metamodel URL/path.
+
+Model importedPackage references found in selected XMI include:
+- http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#/
+- pathmap://GENMYMODEL_LIBRARIES/GenMyModelPrimitiveTypes.library.uml#/
+These are external/library references and are not directly present as files in this ModelSet release.

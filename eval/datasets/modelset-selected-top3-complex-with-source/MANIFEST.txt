@@ -1,0 +1,19 @@
+ModelSet Top-3 Complex Models Package
+Created: 2026-03-22
+
+Contains one folder per selected model under models/:
+- raw-data model (.xmi)
+- txt artifact (.txt)
+- graph artifact (.json)
+- model_source_info.json (DB provenance + metadata + original paths)
+
+Included project-level source files:
+- README.md
+- RELEASE_README.md
+- LICENSE.md
+- CITATION.cff
+
+Selected models:
+1. _iqBtwK3gEemHYc7DDM2g2A | elements=12427 attrs=27647 bytes=1436396
+2. 0c5d701a-fd92-4732-975e-56919857c0d7 | elements=6807 attrs=16435 bytes=836346
+3. _ypy5gIoQEeq3N_Xh6gsEIQ | elements=5759 attrs=15429 bytes=699745

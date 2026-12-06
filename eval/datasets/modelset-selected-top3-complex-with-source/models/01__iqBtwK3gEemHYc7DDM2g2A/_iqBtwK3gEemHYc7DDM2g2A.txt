@@ -1,0 +1,1350 @@
+facebookwatchdog
+To view your model, drag and drop elements from the tree. Enjoy!
+com
+classify
+data
+ClassifySentiment
+readAll
+rd
+readJsonFromUrl
+This method is used to read Json Object from specified url executing sentiment analysis online
+@paramurl It is web address of api where sentiment analysis is done
+@return
+@throwsIOException
+@throwsParseException
+url
+getStatus
+This method is used to get status of message whether message is of type 'right' or 'wrong'
+@parammessage It is user posted message
+@return
+message
+classifySentiment
+This method is used for calling getStatus() method
+@parammessage  It is user posted message
+@return
+message
+PostClass
+classifyPost
+This method is used for getting category of user message such as politics, entertainment, education, history or sports
+@parammessage
+@return
+message
+appPath
+Sentiment
+getScoring
+parameter
+social
+bean
+CategoryCounts
+sportsCount
+educationCount
+entertainmentCount
+historyCount
+politicsCount
+getSportsCount
+setSportsCount
+sportsCount
+getEducationCount
+setEducationCount
+educationCount
+getEntertainmentCount
+setEntertainmentCount
+entertainmentCount
+getHistoryCount
+setHistoryCount
+historyCount
+getPoliticsCount
+setPoliticsCount
+politicsCount
+CommentBean
+id
+imageFId
+emailFId
+comment
+time
+date
+status
+getId
+setId
+id
+getImageFId
+setImageFId
+imageFId
+getEmailFId
+setEmailFId
+emailFId
+getComment
+setComment
+comment
+getTime
+setTime
+time
+getDate
+setDate
+date
+getStatus
+setStatus
+status
+FriendRequest
+id
+email1
+email2
+date
+getId
+setId
+id
+getEmail1
+setEmail1
+email1
+getEmail2
+setEmail2
+email2
+getDate
+setDate
+date
+Friends
+email1
+email2
+getEmail1
+setEmail1
+email1
+getEmail2
+setEmail2
+email2
+ImageBean
+id
+imageName
+emailFId
+time
+date
+messageFId
+getId
+setId
+id
+getImageName
+setImageName
+imageName
+getEmailFId
+setEmailFId
+emailFId
+getTime
+setTime
+time
+getDate
+setDate
+date
+getMessageFId
+setMessageFId
+messageFId
+LikeBean
+id
+emailFId
+imageFId
+time
+date
+getId
+setId
+id
+getEmailFId
+setEmailFId
+emailFId
+getImageFId
+setImageFId
+imageFId
+getTime
+setTime
+time
+getDate
+setDate
+date
+MessageBean
+id
+emailFId
+message
+time
+date
+category
+recFId
+imageFId
+status
+getId
+setId
+id
+getEmailFId
+setEmailFId
+emailFId
+getMessage
+setMessage
+message
+getTime
+setTime
+time
+getDate
+setDate
+date
+getCategory
+setCategory
+category
+getRecFId
+setRecFId
+recFId
+getImageFId
+setImageFId
+imageFId
+setStatus
+status
+getStatus
+MessageCommentBean
+id
+messageFId
+emailFId
+comment
+time
+date
+status
+getId
+setId
+id
+getMessageFId
+setMessageFId
+messageFId
+getEmailFId
+setEmailFId
+emailFId
+getComment
+setComment
+comment
+getTime
+setTime
+time
+getDate
+setDate
+date
+getStatus
+toString
+setStatus
+status
+MessageLikeBean
+id
+emailFId
+messageFId
+time
+date
+getId
+setId
+id
+getEmailFId
+setEmailFId
+emailFId
+getMessageFId
+setMessageFId
+messageFId
+getTime
+setTime
+time
+getDate
+setDate
+date
+ProfessionBean
+email
+profession
+qualification
+workIn
+getEmail
+setEmail
+email
+getProfession
+setProfession
+profession
+getQualification
+setQualification
+qualification
+getWorkIn
+setWorkIn
+workIn
+ProfileInfo
+email
+first
+last
+path
+getEmail
+setEmail
+email
+getfirst
+setfirst
+first
+getlast
+setlast
+last
+getpath
+setpath
+path
+TableBean
+postId
+friendEmail
+displayed
+getfriendEmail
+setfriendEmail
+friendEmail
+getPostId
+setPostId
+postId
+getDisplayed
+setDisplayed
+displayed
+UserInfo
+first
+last
+password
+email
+phone
+local
+permanent
+dob
+gender
+getFirst
+setFirst
+first
+getLast
+setLast
+second
+getPassword
+setPassword
+password
+getEmail
+setEmail
+email
+getPhone
+setPhone
+phone
+getLocal
+setLocal
+local
+getPermanent
+setPermanent
+permanent
+getDOB
+setDOB
+dob
+getGender
+setGender
+gender
+Warning
+id
+emailFId
+message
+category
+time
+date
+getId
+setId
+id
+getEmailFId
+setEmailFId
+emailFId
+getMessage
+setMessage
+message
+getTime
+setTime
+time
+getDate
+setDate
+date
+getCategory
+setCategory
+category
+dao
+AccountBanDAO
+AccountBanDAO
+banAccount
+this method inserts Ban Record into 'accountban' table
+@paramemail Email Id of user
+@paramphone Mobile number of user
+@return
+email
+phone
+checkBanEmail
+this method checks whether user is banned or not
+@paramemail Email Id of user
+@return
+email
+checkBanPhone
+this method checks whether user is banned or not
+@paramphone Mobile number of user
+@return
+phone
+AccountBanDAO2
+AccountBanDAO2
+banAccount
+this method inserts Ban Record into 'accountban' table
+@paramemail Email Id of user
+@paramphone Mobile number of user
+@return
+email
+phone
+checkBanEmail
+this method checks whether user is banned or not
+@paramemail Email Id of user
+@return
+email
+checkBanPhone
+this method checks whether user is banned or not
+@paramphone Mobile number of user
+@return
+phone
+AdultDetectionDAO
+AdultDetectionDAO
+insertAdultCrime
+email
+count
+getAdultCount
+email
+updateAdultRecord
+This method is used to update adult image record  in 'adultdetection' table
+@paramemail
+@paramcount
+@return integer
+email
+count
+checkAdultRecord
+email
+deleteAdultRecord
+email
+CommentDAO
+CommentDAO
+insertComment
+This method is used to insert comment record for image into 'comments' table
+@paramcomment
+@return
+comment
+getComments
+This method is used to get comments for image
+@paramimageName
+@paramemail
+@return
+imageName
+email
+deleteComments
+This method is used to delete comments records from 'comments' table for image
+@parampostId Id of Image uploaded by user
+@return
+postId
+getCountOfComments
+This method is used to get count of comments  from 'comments' table for image
+@paramimagePath  Path of Image on server
+@paramemail
+@return
+imagePath
+email
+deleteComment
+This method is used to delete comment record from 'comments' table
+@paramcommentId
+@return
+commentId
+updateComment
+This method is used to update comment  in 'comments' table
+@paramcommentId
+@paramcomment
+@paramtime
+@paramdate
+@paramstatus Comment sentiment such as positive or negative
+@return
+commentId
+comment
+time
+date
+status
+getCommentedImages
+This method is used to get all comments records from 'comments' table inserted by particular user
+@paramemail
+@return
+email
+FriendRequestsDAO
+FriendRequestsDAO
+insertRequest
+This method is used to insert request record from 'friendrequests' table
+@paramreq friend request information
+@return
+req
+getFriendRequests
+This method is used to get request records from 'friendrequests' table for particular user
+@paramemail
+@return
+email
+deleteRequest
+This method is used to delete request record from 'friendrequests' table
+@paramfrndRequest friend request information
+@return
+frndRequest
+getFriendRequest
+This method is used to get request record from 'friendrequests' table
+@paramemail1 Email Id of sender
+@paramemail2 Email Id of Receiver
+@return
+email1
+email2
+deleteRequests
+// These method is used to delete requests records from 'friendrequests' table
+@paramemail
+@return
+email
+FriendsDAO
+FriendsDAO
+selectFriends
+This method is used to check whether two users are friends or not in 'friends' table
+@paramEmail Id of sender
+@paramemail2 Email Id of Receiver
+@return
+email1
+email2
+insertFriends
+This method is used to insert friendship record into 'friends' table
+@paramfriends Friends table record information
+@return
+friends
+getFriends
+This method is used to get records of Friends for user
+@paramemail
+@return
+email
+deleteFriends
+This method is used to delete friendship record from'friends' table
+@paramfrnd Friends table record information
+@return
+frnd
+deleteFriendships
+This method is used to delete friendship records for user from'friends' table
+@paramemail
+@return
+email
+ImagesDAO
+ImagesDAO
+selectImage
+This method is used to check whether image is uploaded by user 
+@paramemail
+@paramimageName
+@return
+email
+imageName
+selectImages
+This method is used to get all Images uploaded by user from 'images' table ordered by date and time
+@paramemailFId
+@return
+emailFId
+insertImage
+This method is used to insert  image record into 'images' table
+@paramimage  Image information object
+@return
+image
+deleteImage
+This method is used to delete  image record from 'images' table
+@paramimage Image information  
+@return
+image
+getImageId
+This method is used to get  image Id for particular image
+@paramimageName
+@paramemail
+@return
+imageName
+email
+getImages
+This method is used to get all images records ordered by date
+@return Images objects taken from table
+getImageById
+This method is used to get  image with particular image Id
+@paramimageId Id of Image
+@return
+imageId
+getMessageId
+This method is used to get  Message Id for particular image
+@paramimageId Id of Image
+@return
+imageId
+deleteImages
+This method is used to delete  records of images for particular user
+@paramemail
+@return
+email
+selectImagesForCategory
+This method is used to get all images having Message images ordered by date and time
+@paramemailFId
+@return
+emailFId
+LikesDAO
+LikesDAO
+selectPostLikes
+This method is used to get Image likes count
+@paramimageName
+@paramemail
+@return
+imageName
+email
+insertLike
+This method is used to insert Like record for image by user
+@paramlike  Like information
+@return 
+like
+imageLiked
+This method is used to check whether image is liked or not by user
+@paramemail
+@parampostId  Id of Image
+@return
+email
+postId
+deleteLike
+This method is used to delete Like record for image from 'likes' table
+@paramemail
+@parampostId Id of Image
+@return
+email
+postId
+deleteLikes
+This method is used to delete Like records for image from 'likes' table
+@parampostId Id of Image
+@return
+postId
+getLikedImages
+This method is used to get Like records for user from 'likes' table for all images liked by user
+@paramemail
+@return
+email
+getLikeRecord
+email
+postId
+MessageDAO
+MessageDAO
+insertMessage
+This method is used to insert  message record into 'messagepost' table
+@parammess Message object containing message information
+@return
+mess
+deleteMessage
+This method is used to delete particular message from 'messagepost' table
+@parammessId Id of User Message record
+@return
+messId
+getMessages
+This method is used to get all messages from 'messagepost' table posted by particular user
+@paramemail
+@return
+email
+getMessagesByRec
+This method is used to get messages from 'messagepost' table from particular user to logged in user
+@paramemail    Sender User Email Id
+@paramrecFId   Receiver user Email Id
+@return
+email
+recFId
+postLiked
+This method is used to check whether Message is liked or not by user
+@paramemail
+@parammessId  Id of message record by facebook user
+@return
+email
+messId
+insertMessLike
+This method is used to insert Like record for Message by user
+@paramlike  Message Like object containing like information
+@return
+like
+deleteMessLike
+This method is used to delete Like record for Message Post from 'messagelikes' table
+@paramemail
+@parammessId  Id of Message by user
+@return
+email
+messId
+deleteMessageLikes
+This method is used to delete Like records for Message from 'messagelikes' table
+@parammessId Id of Message by user
+@return
+messId
+insertComment
+This method is used to insert comment record for Message into 'messagecomments' table
+@paramcomment
+@return
+comment
+getComments
+// This method is used to get comments for posted Message
+@parammessId
+@return
+messId
+deleteComments
+This method is used to delete comments records from 'messagecomments' table for posted Message
+@parammessId
+@return
+messId
+deleteComment
+This method is used to delete particular comment record from 'messagecomments' table
+@paramcommentId Id of Comment on User Message post
+@return
+commentId
+updateComment
+This method is used to update comment record from 'messagecomments' table for posted Message
+@paramcommentId  Id of Comment on User Message post
+@paramcomment
+@paramtime
+@paramdate
+@paramstatus Sentiment of comment such as positive or negative
+@return
+commentId
+comment
+time
+date
+status
+getCommentedPosts
+This method is used to get all comments records from 'messagecomments' table inserted by particular user
+@paramemail
+@return
+email
+getMessageById
+This method is used for getting message record by message id
+@paramid Id of Message Post
+@return 
+id
+getMessageByIdAndCategory
+This method is used for getting message record by message id and category from 'messagepost' table
+@paramid Id of Message Post
+@paramcategory Category of message such as sports, history, entertainment etc.
+@return
+id
+category
+getLikedPosts
+This method is used to get Like records for user from 'messagelikes' table for all messages liked by user
+@paramemail
+@return
+email
+getAllMessages
+This method is used to get all messages from 'messagepost' table ordered by date
+@return
+deleteMessages
+This method is used to delete all messages from 'messagepost' table posted by particular user
+@paramemail
+@return
+email
+getMessagesByCategory
+This method is used to get all messages from 'messagepost' table of specific category posted by particular user
+@paramemail
+@paramcategory Category of message such as sports, history, entertainment etc.
+@return
+email
+category
+getMessagesCategoryCount
+email
+ProfessionDAO
+ProfessionDAO
+selectProfession
+This method is used to check whether user has added profession information
+@paramprof Profession Information
+@return
+prof
+insertProfession
+This method is used to insert profession information into 'profession' table
+@paramprof Profession Information
+@return
+prof
+updateProfession
+This method is used to update profession information into 'profession' table
+@paramprof Profession Information
+@return
+prof
+getProfession
+This method is used to get profession information of user
+@paramemailId
+@return Profession Information
+emailId
+deleteProfession
+This method is used to delete profession information record from 'profession' table
+@paramemail
+@return
+email
+ProfileDAO
+ProfileDAO
+getProfileImage
+This method is used to get Profile information from 'profile' table
+@paramemail
+@return
+email
+insertPic
+This method is used to insert profile information into 'profile' table
+@paramemail
+@paramfirst
+@paramlast
+@paramimagePath
+@return
+email
+first
+last
+imagePath
+deletePic
+This method is used to delete profile information from 'profile' table
+@paramemail
+@return
+email
+getProfileStatus
+email
+TableDAO
+TableDAO
+truncateTable
+This method is used to truncate temporary table	
+@return
+insertRecord
+This method is used to insert into temporary table	
+@parampostId
+@paramfriendEmail
+@paramdisplayed
+@return
+postId
+friendEmail
+displayed
+insertRecordMess
+This method is used to truncate temporarymess table
+@parammessId
+@paramfriendEmail
+@paramdisplayed
+@return
+messId
+friendEmail
+displayed
+selectRecord
+This method is used to check whether temporary table has record for particular user and image
+@parampostId
+@paramfriendEmail
+@return
+postId
+friendEmail
+selectRecordMess
+This method is used to check whether temporarymess table has record for particular user and Message Post
+@parammessId
+@paramfriendEmail
+@return
+messId
+friendEmail
+truncateTableMess
+This method is used to truncate temporarymess table
+@return
+UserDAO
+UserDAO
+init
+This method is used to insert user information into user table	
+@paraminfo User Information
+@return
+info
+initEmail
+This method is used to check whether user login details are correct or not based on Email and Password
+@paraminfo
+@return
+info
+initPhone
+This method is used to check whether user login details are correct or not	based on Mobile No. and password
+@paraminfo
+@return
+info
+getUser
+This method is used to get user information record from 'user' table based on Email and Password	
+@paraminfo
+@return
+info
+getPhone
+This method is used to get user information record from 'user' table based on Mobile No. and password
+@paraminfo
+@return
+info
+getUserRecord
+This method is used to get user information record from 'user' table based on Email only	
+@paraminfo
+@return
+info
+getUserByName
+This method is used to get different users information records from 'user' table based on First Name and Last Name
+@paraminfo
+@return
+info
+deleteUser
+This method is used to delete user record from 'user' table based on Email	
+@paramemail
+@return
+email
+WarningDAO
+WarningDAO
+insertWarning
+This method is used to insert Warning Message record into 'warning' table
+@paramwarn
+@return
+warn
+deleteWarnings
+This method is used to delete Warning Messages records from 'warning' table
+@paramemail
+@return
+email
+getWarning
+This method is used to get Warning Messages records of specific category from 'warning' table
+@paramemail
+@paramcategory
+@return
+email
+category
+getCountOfCrimePosts
+This method is used to get count of  Warning Messages of Crime type from 'warning' table
+@paramemail
+@return
+email
+getCountOfRiotsPosts
+This method is used to get count of  Warning Messages of Riots type from 'warning' table
+@paramemail
+@return
+email
+getCountOfWorstPosts
+This method is used to get count of  Warning Messages of Worst type from 'warning' table
+@paramemail Email of User
+@return Count of Worst Posts
+email
+getWarningId
+This method is used to get Warning Id for new Warning Message
+@return Warning Id
+getCountOfCrimeCategories
+This method is used to get count of Message Posts of Crime Category from 'messagepost' table
+@paramemail Email of user
+@return Count of Crime messages
+email
+getCrimeMessageDate
+This method is used to get date of latest Crime type message from 'messagepost' table
+@paramemail Email of user
+@return Date of Crime Message
+email
+getCountOfBadMessages
+This method is used to get count of Message Posts of wrong status from 'messagepost' table
+@paramemail Email of user
+@return Count of Bad messages
+email
+network
+AcceptRequest
+serialVersionUID
+AcceptRequest
+doGet
+This method is used for adding record of friend request from sender into table 'friendrequests'
+request
+response
+doPost
+request
+response
+DateTest
+isValidDate
+inDate
+main
+args
+Delete
+serialVersionUID
+Delete
+doGet
+This class method is used for deleting comments on images uploaded by user
+request
+response
+doPost
+request
+response
+DeleteMessComment
+serialVersionUID
+DeleteMessComment
+doGet
+request
+response
+doPost
+This class method is used for deleting comments on Posts uploaded by user 
+request
+response
+InsertComment
+serialVersionUID
+InsertComment
+doGet
+request
+response
+doPost
+This class method is used for inserting comments on images uploaded by user
+request
+response
+InsertCommentMess
+serialVersionUID
+InsertCommentMess
+doGet
+request
+response
+doPost
+This class method is used for inserting comments on Posts uploaded by user
+request
+response
+InsertMessage
+serialVersionUID
+InsertMessage
+doGet
+request
+response
+doPost
+This class method is used for inserting post messages uploaded by user
+request
+response
+Like
+serialVersionUID
+Like
+doGet
+This class method is used for inserting Image like by user into table 'likes'
+request
+response
+doPost
+request
+response
+getImageName
+imagePath
+LoginProcess
+serialVersionUID
+LoginProcess
+doGet
+request
+response
+doPost
+This class method is called for checking user inputs for Logging in
+request
+response
+LogoutServlet
+doGet
+This class method is called for Log Out of user
+request
+response
+MessageLike
+serialVersionUID
+MessageLike
+doGet
+This class method is used for inserting Message Post like by user into table 'messagelikes'
+request
+response
+doPost
+request
+response
+MessageUnlike
+serialVersionUID
+MessageUnlike
+doGet
+This class method is used for Unliking message post
+request
+response
+doPost
+request
+response
+NoCacheFilter
+init
+config
+doFilter
+req
+res
+chain
+destroy
+RejectRequest
+serialVersionUID
+RejectRequest
+doGet
+This class method is used for rejecting Friend request from sender
+request
+response
+doPost
+request
+response
+RemoveMessage
+serialVersionUID
+RemoveMessage
+doGet
+request
+response
+doPost
+This class method is used for deleting message from facebook
+request
+response
+RemovePost
+serialVersionUID
+RemovePost
+doGet
+This class method is used for deleting Image from facebook
+request
+response
+doPost
+request
+response
+getImageName
+imagePath
+SendRequest
+serialVersionUID
+SendRequest
+doGet
+request
+response
+doPost
+This class method is used to send Friend Request to user
+request
+response
+TransactionManager
+con
+TransactionManager
+check
+Execute Select Query on Database tables
+@paramquery
+@return
+query
+check1
+Execute Non-select Query on Database table
+@paramquery
+@return
+query
+closeConnection
+Close the connection object of database
+Unfriend
+serialVersionUID
+Unfriend
+doGet
+request
+response
+doPost
+This class method is used for breaking friendship with user
+request
+response
+Unlike
+serialVersionUID
+Unlike
+doGet
+This class method is used for Unliking Image
+request
+response
+doPost
+request
+response
+getImageName
+imagePath
+UpdateProfession
+serialVersionUID
+UpdateProfession
+doGet
+request
+response
+doPost
+These class method updates profession information of user
+request
+response
+UserRegistration
+serialVersionUID
+SAVE_DIR
+UserRegistration
+doGet
+request
+response
+doPost
+This class method is used for registration of user in facebook portal created
+request
+response
+UsersRegistered
+serialVersionUID
+UsersRegistered
+doGet
+This class method is used for getting users list with same name searched by you 
+request
+response
+doPost
+request
+response
+UtilityEmail
+emailOrNot
+This method checks whether email entered by user has correct pattern or not
+@paraminput
+@return
+input
+UtilityPhone
+numberOrNot
+input
+utility
+CategoriesAPI
+getCategory
+message
+Category
+readAll
+This method is used for reading text returned from url in String form
+@paramrd Reader object used to read data
+@return
+@throwsIOException
+rd
+readJsonFromUrl
+This method is used to read JSON object that contains data obtained from url
+@paramurl url address where Classification of text is done by online api
+@return
+@throwsIOException
+@throwsParseException
+url
+getCategory
+This method is used obtain JSON object and get categories from JSON object to find score for each category based on user message
+@parammessage
+@return
+message
+classify
+message
+CheckSentiment
+getScore
+This method returns sentiment of user message or comment such as crime, worst, riots or neutral
+@paramcomment  it can be user comment or posted message
+@return
+comment
+appPath
+FolderOperations
+deleteFolder
+This method deletes folder at appPath
+@paramemail
+@paramappPath
+@return
+email
+appPath
+GetTime
+getCurrentTimeStamp
+This method returns current system time in Time object
+@return
+getCurrentTimeStamp1
+This method returns current system time in Timestamp object
+@return
+IdDAO
+IdDAO
+getRequestId
+This method is used to generate and return Id for 'requests' table
+@return
+getPostId
+This method is used to generate and return Id for 'images' table
+@return
+getCommentId
+This method is used to generate and return Id for 'comments' table
+@return
+getLikeId
+This method is used to generate and return Id for 'likes' table
+@return
+getMessageId
+This method is used to generate and return Id for 'messagepost' table
+@return
+getMessageLikeId
+This method is used to generate and return Id for 'messagelikes' table
+@return
+getMessageCommentId
+This method is used to generate and return Id for 'messagecomments' table
+@return
+LikedOrNot
+getLikedStatus
+email
+imagePath
+userEmail
+getImageName
+imagePath
+PostLikes
+getPostLikes
+imageName
+email
+upload
+file
+FileUploadHandler
+SAVE_DIR
+fileName1
+doPost
+This method is used for uploading Images of user
+request
+response
+extractFileName
+Extracts file name from HTTP header content-disposition
+part
+ProfilePicture
+SAVE_DIR
+ProfilePicture
+doGet
+request
+response
+doPost
+This method is used for uploading Profile Picture of user
+request
+response
+extractFileName
+part
+genmymodelreverse
+java.io.IOException
+java.io.Reader
+java.text.ParseException
+org.json.JSONObject
+java.sql.Date
+java.sql.Time
+java.sql.Timestamp
+java.sql.ResultSet
+javax.servlet.ServletException
+javax.servlet.http.HttpServlet
+javax.servlet.http.HttpServletRequest
+javax.servlet.http.HttpServletResponse
+javax.servlet.Filter
+javax.servlet.FilterChain
+javax.servlet.FilterConfig
+javax.servlet.ServletRequest
+javax.servlet.ServletResponse
+java.sql.Connection
+javax.servlet.http.Part
+java.lang.StringBuilder
+tm_WarningDAO_TransactionManager_16
+warningdao
+tm
+tm_ProfileDAO_TransactionManager_5
+profiledao
+tm
+tm_IdDAO_TransactionManager_6
+iddao
+tm
+tm_AccountBanDAO_TransactionManager_19
+accountbandao
+tm
+tm_AdultDetectionDAO_TransactionManager_4
+adultdetectiondao
+tm
+tm_InsertCommentMess_TransactionManager_15
+insertcommentmess
+tm
+tm_ImagesDAO_TransactionManager_10
+imagesdao
+tm
+tm_ProfilePicture_TransactionManager_0
+profilepicture
+tm
+tm_LoginProcess_TransactionManager_7
+loginprocess
+tm
+tm_CommentDAO_TransactionManager_2
+commentdao
+tm
+tm_ProfessionDAO_TransactionManager_13
+professiondao
+tm
+tm_FriendRequestsDAO_TransactionManager_9
+friendrequestsdao
+tm
+tm_InsertMessage_TransactionManager_12
+insertmessage
+tm
+tm_InsertComment_TransactionManager_18
+insertcomment
+tm
+tm_TableDAO_TransactionManager_3
+tabledao
+tm
+tm_FriendsDAO_TransactionManager_1
+friendsdao
+tm
+tm_MessageDAO_TransactionManager_11
+messagedao
+tm
+tm_LikesDAO_TransactionManager_20
+likesdao
+tm
+tm_AccountBanDAO2_TransactionManager_14
+accountbandao2
+tm
+tm_UsersRegistered_TransactionManager_8
+usersregistered
+tm
+tm_UserDAO_TransactionManager_17
+userdao
+tm

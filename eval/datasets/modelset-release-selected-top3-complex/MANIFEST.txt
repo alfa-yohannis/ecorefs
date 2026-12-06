@@ -1,0 +1,10 @@
+Top 3 most complex models from ModelSet raw-data
+Metric: XML element count (tie-breakers: attribute count, file size)
+Selection date: 2026-03-22
+
+1. /data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-genmymodel-uml/data/_iqBtwK3gEemHYc7DDM2g2A.xmi
+   element_count=12427, attribute_count=27647, bytes=1436396
+2. /data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-genmymodel-uml/data/0c5d701a-fd92-4732-975e-56919857c0d7.xmi
+   element_count=6807, attribute_count=16435, bytes=836346
+3. /data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-genmymodel-uml/data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi
+   element_count=5759, attribute_count=15429, bytes=699745

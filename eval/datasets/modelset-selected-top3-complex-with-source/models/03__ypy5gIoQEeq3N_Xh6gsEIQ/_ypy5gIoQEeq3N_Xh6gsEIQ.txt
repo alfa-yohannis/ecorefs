@@ -1,0 +1,1366 @@
+dapur sehat
+Admin
+Customer
+System Toko Dapur Sehat
+MELAKUKAN REGISTRASI
+MENGELOLA DATA BARANG
+MENGELOLA DATA INVOICE
+MENGELOLA DATA CUSTOMER
+MENGELOLA DATA BLOG
+MENGIRIM PESAN
+MElIHAT PESAN
+MENGUBAH PROFIL
+MELIHAT BARANG
+MELIHAT BLOG
+MELAKUKAN TRANSAKSI
+MELAKUKAN LOGOUT
+MELAKUKAN LOGIN
+MENERIMA PESAN_Admin
+mENERIMA PESAN
+admin
+MELIHAT BLOG_Customer
+mELIHAT BLOG
+customer
+Admin_MENGELOLA DATA BARANG
+admin
+mENGELOLA DATA BARANG
+Admin_MENGELOLA DATA INVOICE
+admin
+mENGELOLA DATA INVOICE
+Admin_MENGELOLA DATA CUSTOMER
+admin
+mENGELOLA DATA CUSTOMER
+Admin_MENGELOLA DATA BLOG
+admin
+mENGELOLA DATA BLOG
+Admin_MENGIRIM PESAN
+admin
+mENGIRIM PESAN
+Admin_MELAKUKAN LOGOUT
+admin
+mELAKUKAN LOGOUT
+Customer_MELAKUKAN REGISTRASI
+customer
+mELAKUKAN REGISTRASI
+Customer_MENERIMA PESAN
+customer
+mENERIMA PESAN
+Customer_MENGIRIM PESAN
+customer
+mENGIRIM PESAN
+Customer_MENGUBAH PROFIL
+customer
+mENGUBAH PROFIL
+Customer_MELIHAT BARANG
+customer
+mELIHAT BARANG
+Customer_MELAKUKAN TRANSAKSI
+customer
+mELAKUKAN TRANSAKSI
+Admin-Activity Diagram
+Admin
+System
+Database
+Customer
+System
+Database
+Admin
+System
+Database
+System
+Database
+Admin
+Admin
+System
+Admin
+System
+Database
+System
+Database
+Admin
+System
+Admin
+Database
+Admin
+System
+Admin
+System
+Database
+Admin
+System
+Database
+Database
+System
+Admin
+Admin
+System
+Admin
+System
+Database
+Database
+System
+Admin
+Database
+System
+Admin
+Admin
+System
+Admin
+System
+Database
+customer
+system
+database
+admin
+system
+admin
+system
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow5
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow5
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow42
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow6
+true
+ControlFlow6
+true
+ControlFlow6
+true
+ControlFlow6
+true
+ControlFlow6
+true
+ControlFlow6
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow7
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow8
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow8
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow43
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow9
+true
+ControlFlow9
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow52
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow52
+true
+ControlFlow422
+true
+ControlFlow422
+true
+ControlFlow62
+true
+ControlFlow62
+true
+ControlFlow62
+true
+ControlFlow62
+true
+ControlFlow62
+true
+ControlFlow62
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow72
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow10
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow102
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow11
+true
+ControlFlow11
+true
+ControlFlow11
+true
+ControlFlow11
+true
+ControlFlow11
+true
+ControlFlow11
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow12
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+InitialNode
+membuka halaman login
+menampilkan halaman login
+Fork
+masukkan username
+masukkan password
+Join
+mengklik tombol login
+validasi akun
+Decision
+ActivityFinal2
+Fork2
+masukkan username
+masukkan password
+Join2
+mengklik tombol login
+validasi akun
+Decision2
+menampilkan pesan gagal login
+menampilkan halaman beranda customer
+membuka halaman login
+menampilkan halaman login
+InitialNode2
+InitialNode
+membuka halaman data barang
+menampilkan data barang
+menampilkan halaman beranda admin
+menampilkan pesan gagal login
+ActivityFinal
+mengklik tambah data barang
+mengisi data barang baru
+memilih kategori
+menampilkan form tambah data barang
+validasi data
+menampilkan pesan gagal menambahkan
+Decision
+Decision
+snack
+food
+kitchen need
+Merge
+mengklik tombol simpan
+simpan data 
+Merge
+menampilkan pesan berhasil menambahkan
+ActivityFinal
+Merge
+InitialNode3
+membuka halaman data barang
+mengklik edit data barang
+mengubah isi data barang 
+memilih kategori
+Decision3
+snack2
+food2
+kitchen need2
+Merge2
+menampilkan data barang
+menampilkan form edit data barang
+mengklik tombol simpan
+menampilkan pesan gagal mengubah
+Merge2
+ActivityFinal3
+menampilkan pesan berhasil mengubah
+Decision3
+simpan data
+validasi data
+pilih data yang ingin di ubah
+InitialNode
+membuka halaman data barang
+menampilkan halaman data barang
+mengklik data 
+mengklik detail barang
+menampilkan detail barang
+ActivityFinal
+InitialNode
+membuka halaman data barang
+menampilkan halaman data barang
+mengklik data 
+mengklik hapus barang
+menampilkan pesan konfirmasi
+batalkan
+lanjutkan
+menampilkan halaman data barang
+menghapus database
+simpan data
+menampilkan pesan data berhasil dihapus
+Decision
+Merge
+ActivityFinal
+InitialNode4
+membuka halaman data invoice
+mengklik tambah data invoice
+mengisi data invoice
+menampilkan data invoice
+menampilkan form tambah data invoice
+validasi data
+menampilkan pesan gagal menambahkan
+Decision4
+mengklik tombol simpan
+Merge3
+ActivityFinal4
+menampilkan pesan berhasil menambahkan
+simpan data 2
+InitialNode42
+membuka halaman data invoice
+mengklik edit data invoice
+mengubah isi data invoice 
+mengklik tombol simpan
+menampilkan data invoice
+menampilkan form edit data invoice
+menampilkan pesan gagal mengubah 
+Merge32
+menampilkan pesan berhasil mengubah
+ActivityFinal42
+Decision42
+validasi data
+simpan data
+pilih data yang ingin diubah
+InitialNode5
+membuka halaman data invoice
+mengklik data 
+mengklik detail data
+menampilkan halaman data invoice
+menampilkan detail data
+ActivityFinal5
+InitialNode6
+membuka halaman data invoice
+menampilkan halaman data invoice
+mengklik data
+mengklik hapus data
+menampilkan pesan konfirmasi
+batalkan
+lanjutkan
+Decision5
+menghapus database
+menampilkan halaman data invoice
+simpan data
+menampilkan pesan data berhasil dihapus
+Merge4
+ActivityFinal6
+InitialNode43
+membuka halaman data customer
+mengklik tambah data customer
+mengisi data customer
+menampilkan form tambah data customer
+menampilkan data customer
+mengklik tombol simpan
+menampilkan pesan gagal menambahkan
+Merge33
+menampilkan pesan berhasil menambahkan
+ActivityFinal43
+Decision43
+validasi data
+simpan data 
+InitialNode422
+membuka halaman data customer
+pilih data yang ingin diubah
+mengklik edit data customer
+menampilkan form edit data customer
+mengubah isi data customer
+menampilkan data customer
+mengklik tombol simpan
+menampilkan pesan gagal mengubah
+Decision422
+Merge322
+validasi data
+menampilkan pesan berhasil mengubah
+simpan data
+ActivityFinal422
+InitialNode52
+membuka halaman data customer
+pilih  data
+mengklik detail data
+menampilkan halaman data customer
+menampilkan detail data
+ActivityFinal52
+InitialNode62
+membuka halaman data customer
+pilih data
+mengklik hapus data
+menampilkan halaman data customer
+menampilkan pesan konfirmasi
+batalkan
+Decision52
+lanjutkan
+menampilkan halaman data customer
+menampilkan pesan data berhasil dihapus
+menghapus database
+simpan data
+Merge42
+ActivityFinal62
+InitialNode7
+membuka halaman data blog
+mengklik tambah data blog
+menampilkan data blog
+menampilkan form tambah data blog
+mengisi data blog baru
+memilih kategori
+Decision6
+resep
+info
+Merge5
+validasi data
+mengklik tombol simpan
+Decision6
+menampilkan pesan gagal menambahkan
+ActivityFinal7
+Merge5
+menampilkan pesan berhasil menambahkan
+simpan data 
+InitialNode72
+membuka halaman data blog
+pilih data yang ingin diubah
+mengubah isi data blog
+memilih kategori
+resep
+info
+Merge52
+menampilkan data blog
+menampilkan form edit data blog
+Decision62
+mengklik tombol simpan
+menampilkan pesan gagal menambahkan
+Decision62
+ActivityFinal72
+Merge52
+validasi data
+menampilkan pesan berhasil menambahkan
+simpan data 
+mengklik edit data blog
+InitialNode8
+membuka halaman data blog 
+menampilkan halaman data blog
+mengklik data
+mengklik detail data blog
+menampilkan detail data blog
+ActivityFinal8
+InitialNode9
+membuka halaman data blog
+menampilkan halaman data blog
+mengklik data 
+mengklik hapus blog
+menampilkan pesan konfirmasi
+batalkan
+menampilkan halaman data blog
+Decision7
+lanjutkan
+menampilkan pesan data berhasil dihapus
+Merge6
+ActivityFinal9
+menghapus database
+simpan data
+InitialNode
+membuka halaman pesan
+menampilkan halaman pesan
+mengklik pesan 
+menampilkan isi pesan 
+ActivityFinal
+InitialNode
+mengklik tombol logout
+menampilkan pilihan konfirmasi
+menampilkan halaman login
+Decision
+cancel logout
+yes logout
+Merge
+ActivityFinal
+memilih aksi
+InitialNode
+membuka halaman barang
+menampilkan halaman barang
+mengklik kirim pesan ke admin
+menampilkan form pesan
+mengisi pesan
+mengklik kirim pesan
+simpan data ke table pesan
+menampilkan pesan berhasil dikirim
+ActivityFinal
+Customer_MELAKUKAN LOGOUT
+customer
+mELAKUKAN LOGOUT
+Customer-Activity Diagram
+Customer
+System
+Database
+Customer
+System
+Database
+customer
+system
+customer
+system
+database
+customer
+system
+database
+customer
+database
+system
+system2
+database2
+admin
+customer
+system
+customer
+system
+database
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow2
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow3
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow4
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+ControlFlow
+true
+InitialNode
+membuka halaman login
+Fork
+menampilkan halaman login
+masukkan username
+masukkan password
+Join
+mengklik tombol login
+menampilkan pesan gagal login
+Decision
+validasi akun
+menampilkan halaman beranda customer
+InitialNode
+membuka halaman registrasi
+menampilkan halaman registrasi
+menginputkan data
+mengklik tombol buat akun 
+validasi data
+Decision
+menampilkan pesan gagal membuat akun
+simpan data
+Fork
+menampilkan halaman login
+menampilkan pesan berhasil membuat akun
+Join2
+Merge
+ActivityFinal
+Merge
+ActivityFinal
+InitialNode2
+Decision2
+cancel logout
+mengklik tombol logout
+Merge2
+memilih aksi
+yes logout
+ActivityFinal2
+menampilkan pilihan konfirmasi
+menampilkan halaman login2
+InitialNode
+membuka halaman barang
+menampilkan halaman barang
+mengklik detail barang
+memanggil sesuai id barang
+menampilkan isi detail barang
+ActivityFinal
+InitialNode3
+mengklik detail blog
+membuka halaman blog
+ActivityFinal3
+menampilkan halaman blog
+menampilkan isi detail blog
+memanggil sesuai id blog
+InitialNode
+membuka halaman barang
+menampilkan halaman barang
+mengklik tambah ke keranjang
+item masuk ke keranjang belanja
+lanjut pembayaran
+kembali belanja
+membuka halaman keranjang belanja
+menampilkan halaman keranjang belanja
+Decision
+pilih aksi
+hapus belanja
+menampilkan form pengiriman
+mengisi form pengiriman
+mengklik lakukan transaksi
+proses vallidasi
+tambah data ke table invoice
+Fork2
+Join3
+menampilkan transaksi berhasil
+Merge
+ActivityFinal
+InitialNode4
+Decision3
+membuka halaman pesan
+membalas pesan
+membuat pesan baru
+pilih username tujuan
+mengklik pesan masuk
+Merge3
+tulis isi pesan
+menampilkan halaman pesan
+mengklik tombol kirim
+menampilkan gagal mengirim pesan
+Decision3
+mengirimkan pesan
+validasi data2
+menyimpan data pesan
+Merge7
+ActivityFinal4
+menampilkan pesan terkirim
+InitialNode
+membuka halaman pesan
+menampilkan halaman pesan
+menampilkan isi pesan
+membuka pesan
+ActivityFinal
+InitialNode
+membuka menu ubah profil
+menampilkan halaman ubah profil
+pilih aksi
+Decision
+ubah foto profil
+ubah password
+ubah informasi pribadi
+menampilkan form upload foto
+menampilkan form ubah password
+menampilkan form ubah informasi pribadi
+Merge
+mengisi data baru
+mengklik save
+simpan data perubahan
+menampilkan pesan berhasil mengubah
+ActivityFinal5

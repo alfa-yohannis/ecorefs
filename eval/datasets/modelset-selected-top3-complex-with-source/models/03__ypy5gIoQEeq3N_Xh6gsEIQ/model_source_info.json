@@ -1,0 +1,57 @@
+{
+  "selection": {
+    "rank": 3,
+    "metric": "xml_element_count (tie-breakers: attribute_count, file_size_bytes)",
+    "element_count": 5759,
+    "attribute_count": 15429,
+    "file_size_bytes": 699745
+  },
+  "modelset_db": {
+    "dataset_db": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/datasets/dataset.genmymodel/data/genmymodel.db",
+    "model_id": "repo-genmymodel-uml/data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi",
+    "model_row": {
+      "id": "repo-genmymodel-uml/data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi",
+      "repo": "repo-genmymodel-uml",
+      "filename": "data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi"
+    },
+    "metadata_raw": "category: unknown, domain: unknown, language: unknown, type: activity",
+    "metadata_json": {
+      "domain": [
+        "unknown"
+      ],
+      "language": [
+        "unknown"
+      ],
+      "type": [
+        "activity"
+      ],
+      "category": [
+        "unknown"
+      ]
+    },
+    "repositories_table_count": 0,
+    "source_repository_url": null,
+    "source_repository_note": "No per-model repository URL available in repositories table of this release (count=0)."
+  },
+  "copied_artifacts": {
+    "raw_model_xmi": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/models/03__ypy5gIoQEeq3N_Xh6gsEIQ/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/models/03__ypy5gIoQEeq3N_Xh6gsEIQ/_ypy5gIoQEeq3N_Xh6gsEIQ.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/models/03__ypy5gIoQEeq3N_Xh6gsEIQ/_ypy5gIoQEeq3N_Xh6gsEIQ.json"
+  },
+  "original_paths": {
+    "raw_model_xmi": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-genmymodel-uml/data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/txt/repo-genmymodel-uml/data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi/_ypy5gIoQEeq3N_Xh6gsEIQ.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/graph/repo-genmymodel-uml/data/_ypy5gIoQEeq3N_Xh6gsEIQ.xmi/_ypy5gIoQEeq3N_Xh6gsEIQ.json"
+  },
+  "metamodel": {
+    "kind": "UML Ecore metamodel",
+    "nsURI": "http://www.eclipse.org/uml2/5.0.0/UML",
+    "metamodel_file": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset-selected-top3-complex-with-source/metamodel/UML.ecore",
+    "metamodel_source_path": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-ecore-all/data/alfa-ryano/org.eclipse.uml2.uml.cbp/model/UML.ecore",
+    "selection_note": "Matched by exact UML nsURI used by selected XMI models.",
+    "imported_packages_in_model": [
+      "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#/"
+    ],
+    "unresolved_import_note": "Some imports are external URIs (e.g., OMG PrimitiveTypes.xmi, GenMyModel pathmap) and are not stored as direct files in ModelSet raw-data."
+  }
+}

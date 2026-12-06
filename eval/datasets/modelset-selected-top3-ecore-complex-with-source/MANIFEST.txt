@@ -1,0 +1,13 @@
+ModelSet Top-3 Complex Ecore Models Package (deduplicated by model name/content)
+Created: 2026-03-22
+
+Contains one folder per selected model under models/:
+- raw-data .ecore model
+- txt artifact (.txt) when available
+- graph artifact (.json) when available
+- model_source_info.json (DB provenance + metadata + source paths)
+
+Selected models:
+1. repo-ecore-all/data/swmuir/knarts/fhir/plugins/org.eclipse.mdht.uml.fhir.core/src/org/eclipse/mdht/hl7/fhir/valueSets/impl/valueSets.ecore | elements=4100 attrs=6873 bytes=287443
+2. repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore | elements=3743 attrs=9022 bytes=341506
+3. repo-ecore-all/data/jconlon/tracker/tracker/tags/REL-desktop.beta.0.7/com.verticon.oasis.xal.core.model/model/xal.ecore | elements=3725 attrs=7889 bytes=351358

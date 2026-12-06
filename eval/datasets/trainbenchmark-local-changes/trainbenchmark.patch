@@ -1,0 +1,766 @@
+diff --git a/build.gradle b/build.gradle
+index bc33d47..69acb1b 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -1,3 +1,7 @@
++plugins {
++	id 'com.github.johnrengelman.shadow' version '8.1.1' apply false
++}
++
+ allprojects  {
+ 	group = 'hu.bme.mit.trainbenchmark'
+ 	version = '1.0.0-SNAPSHOT'
+@@ -9,7 +13,7 @@ subprojects {
+ 	targetCompatibility = 1.8
+ 
+ 	task packageSources(type: Jar) {
+-		classifier = 'sources'
++		archiveClassifier = 'sources'
+ 		from sourceSets.main.allSource
+ 	}
+ 
+@@ -22,15 +26,6 @@ subprojects {
+ 	}
+ }
+ 
+-buildscript {
+-	repositories {
+-		maven { url "https://plugins.gradle.org/m2/" }
+-	}
+-	dependencies {
+-		classpath group: 'com.github.jengelman.gradle.plugins', name: 'shadow', version: '2.0.1'
+-	}
+-}
+-
+ ext {
+ 	commonsExecVersion = '1.3'
+ 	commonsIoVersion = '2.5'
+diff --git a/gradle/source-layout-xcore.gradle b/gradle/source-layout-xcore.gradle
+index d46bb09..350a3b1 100644
+--- a/gradle/source-layout-xcore.gradle
++++ b/gradle/source-layout-xcore.gradle
+@@ -2,7 +2,6 @@ sourceSets {
+ 	main {
+ 		java.srcDirs = ['src', 'src-gen']
+ 		resources.srcDirs = ['src', 'src-gen']
+-		xtendOutputDir = 'xtend-gen'
+ 	}
+ 	test {
+ 		java.srcDirs = []
+diff --git a/gradle/wrapper/gradle-wrapper.properties b/gradle/wrapper/gradle-wrapper.properties
+index 16d2805..bbd1dd9 100644
+--- a/gradle/wrapper/gradle-wrapper.properties
++++ b/gradle/wrapper/gradle-wrapper.properties
+@@ -1,5 +1,6 @@
++#Sat Mar 21 22:19:55 WIB 2026
+ distributionBase=GRADLE_USER_HOME
+ distributionPath=wrapper/dists
+-distributionUrl=https\://services.gradle.org/distributions/gradle-4.7-bin.zip
++distributionUrl=https\://services.gradle.org/distributions/gradle-8.9-bin.zip
+ zipStoreBase=GRADLE_USER_HOME
+ zipStorePath=wrapper/dists
+diff --git a/settings.gradle b/settings.gradle
+index c1594ab..5d574d6 100644
+--- a/settings.gradle
++++ b/settings.gradle
+@@ -14,7 +14,8 @@ include ':trainbenchmark-generator-rdf'
+ include ':trainbenchmark-generator-sql'
+ include ':trainbenchmark-reporting'
+ include ':trainbenchmark-scripts'
+-include ':trainbenchmark-server'
++// Disabled for Gradle 8/JDK 21 compatibility (legacy Gretty plugin).
++//include ':trainbenchmark-server'
+ include ':trainbenchmark-tool'
+ include ':trainbenchmark-tool-emf'
+ include ':trainbenchmark-tool-emfapi'
+diff --git a/trainbenchmark-config/build.gradle b/trainbenchmark-config/build.gradle
+index dfb4b91..006e404 100644
+--- a/trainbenchmark-config/build.gradle
++++ b/trainbenchmark-config/build.gradle
+@@ -1,5 +1,5 @@
+ dependencies {
+-  compile group: 'commons-lang', name: 'commons-lang', version: commonsLangVersion
+-  compile group: 'com.google.guava', name: 'guava', version: guavaVersion
+-  compile group: 'com.esotericsoftware', name: 'kryo-shaded', version: kryoVersion
++  implementation group: 'commons-lang', name: 'commons-lang', version: commonsLangVersion
++  implementation group: 'com.google.guava', name: 'guava', version: guavaVersion
++  implementation group: 'com.esotericsoftware', name: 'kryo-shaded', version: kryoVersion
+ }
+diff --git a/trainbenchmark-format-emf-model/.classpath b/trainbenchmark-format-emf-model/.classpath
+index 75b43a4..4be791f 100644
+--- a/trainbenchmark-format-emf-model/.classpath
++++ b/trainbenchmark-format-emf-model/.classpath
+@@ -1,9 +1,12 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <classpath>
+-	<classpathentry kind="src" path="src"/>
+-	<classpathentry kind="src" path="build/xcore/main"/>
+-	<classpathentry kind="src" path="xtend-gen"/>
++	<classpathentry kind="src" output="bin/main" path="src">
++		<attributes>
++			<attribute name="gradle_scope" value="main"/>
++			<attribute name="gradle_used_by_scope" value="main,test"/>
++		</attributes>
++	</classpathentry>
+ 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8/"/>
+ 	<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
+-	<classpathentry kind="output" path="bin"/>
++	<classpathentry kind="output" path="bin/default"/>
+ </classpath>
+diff --git a/trainbenchmark-format-emf-model/.project b/trainbenchmark-format-emf-model/.project
+index ca689c7..5f732e0 100644
+--- a/trainbenchmark-format-emf-model/.project
++++ b/trainbenchmark-format-emf-model/.project
+@@ -37,4 +37,15 @@
+ 		<nature>org.eclipse.pde.PluginNature</nature>
+ 		<nature>org.eclipse.xtext.ui.shared.xtextNature</nature>
+ 	</natures>
++	<filteredResources>
++		<filter>
++			<id>1774181979246</id>
++			<name></name>
++			<type>30</type>
++			<matcher>
++				<id>org.eclipse.core.resources.regexFilterMatcher</id>
++				<arguments>node_modules|\.git|__CREATED_BY_JAVA_LANGUAGE_SERVER__</arguments>
++			</matcher>
++		</filter>
++	</filteredResources>
+ </projectDescription>
+diff --git a/trainbenchmark-format-emf-model/build.gradle b/trainbenchmark-format-emf-model/build.gradle
+index 11db933..a95d3ab 100644
+--- a/trainbenchmark-format-emf-model/build.gradle
++++ b/trainbenchmark-format-emf-model/build.gradle
+@@ -1,14 +1,14 @@
+ plugins {
+-    id "org.xtext.builder" version "3.0.2"
++    id "org.xtext.builder" version "4.0.0"
+ }
+ 
+ apply plugin: 'org.xtext.xtend'
+ apply from: "${rootDir}/gradle/source-layout-xcore.gradle"
+ 
+ dependencies {
+-	compile "org.eclipse.xtext:org.eclipse.xtext.xbase:${xtextVersion}"
+-	compile 'org.eclipse.emf:org.eclipse.emf.ecore.xcore.lib:+'
+-	testCompile group: 'junit', name: 'junit', version: junitVersion
++	implementation "org.eclipse.xtext:org.eclipse.xtext.xbase:${xtextVersion}"
++	implementation 'org.eclipse.emf:org.eclipse.emf.ecore.xcore.lib:+'
++	testImplementation group: 'junit', name: 'junit', version: junitVersion
+ 
+ 	xtextLanguages 'org.eclipse.emf:org.eclipse.emf.ecore.xcore:+'
+ 	xtextLanguages 'org.eclipse.emf:org.eclipse.emf.ecore.xcore.lib:+'
+diff --git a/trainbenchmark-format-emf/build.gradle b/trainbenchmark-format-emf/build.gradle
+index 68709bc..a22e0c3 100644
+--- a/trainbenchmark-format-emf/build.gradle
++++ b/trainbenchmark-format-emf/build.gradle
+@@ -1,4 +1,4 @@
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-format-emf-model')
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-format-emf-model')
+ }
+diff --git a/trainbenchmark-format-graph-neo4j/build.gradle b/trainbenchmark-format-graph-neo4j/build.gradle
+index bf0e0a6..25a60f6 100644
+--- a/trainbenchmark-format-graph-neo4j/build.gradle
++++ b/trainbenchmark-format-graph-neo4j/build.gradle
+@@ -1,10 +1,10 @@
+ dependencies {
+-	compile project(':trainbenchmark-config')
+-	compile group: 'org.neo4j', name: 'neo4j-cypher', version: neo4jVersion
+-	compile group: 'org.neo4j', name: 'neo4j-io', version: neo4jVersion
+-	compile group: 'org.neo4j', name: 'neo4j-kernel', version: neo4jVersion
+-	compile group: 'org.neo4j', name: 'neo4j-io', version: neo4jVersion, classifier: 'tests'
+-	compile group: 'org.neo4j', name: 'neo4j-kernel', version: neo4jVersion, classifier: 'tests'
+-	compile group: 'org.neo4j.procedure', name: 'apoc', version: neo4jApocVersion
++	implementation project(':trainbenchmark-config')
++	implementation group: 'org.neo4j', name: 'neo4j-cypher', version: neo4jVersion
++	implementation group: 'org.neo4j', name: 'neo4j-io', version: neo4jVersion
++	implementation group: 'org.neo4j', name: 'neo4j-kernel', version: neo4jVersion
++	implementation group: 'org.neo4j', name: 'neo4j-io', version: neo4jVersion, classifier: 'tests'
++	implementation group: 'org.neo4j', name: 'neo4j-kernel', version: neo4jVersion, classifier: 'tests'
++	implementation group: 'org.neo4j.procedure', name: 'apoc', version: neo4jApocVersion
+ }
+ 
+diff --git a/trainbenchmark-format-rdf/build.gradle b/trainbenchmark-format-rdf/build.gradle
+index 81b6e75..c3ce45e 100644
+--- a/trainbenchmark-format-rdf/build.gradle
++++ b/trainbenchmark-format-rdf/build.gradle
+@@ -1,3 +1,3 @@
+ dependencies {
+-  compile project(':trainbenchmark-tool')
++  implementation project(':trainbenchmark-tool')
+ }
+diff --git a/trainbenchmark-format-sql/build.gradle b/trainbenchmark-format-sql/build.gradle
+index 81b6e75..c3ce45e 100644
+--- a/trainbenchmark-format-sql/build.gradle
++++ b/trainbenchmark-format-sql/build.gradle
+@@ -1,3 +1,3 @@
+ dependencies {
+-  compile project(':trainbenchmark-tool')
++  implementation project(':trainbenchmark-tool')
+ }
+diff --git a/trainbenchmark-generator-emf/build.gradle b/trainbenchmark-generator-emf/build.gradle
+index 8c7d29a..b24ae63 100644
+--- a/trainbenchmark-generator-emf/build.gradle
++++ b/trainbenchmark-generator-emf/build.gradle
+@@ -1,15 +1,15 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.generator.emf.EmfGeneratorMain' }
+ }
+ 
+ dependencies {
+-  compile project(':trainbenchmark-tool')
+-  compile project(':trainbenchmark-format-emf')
+-  compile project(':trainbenchmark-generator')
+-  compile group: 'org.eclipse.emf', name: 'org.eclipse.emf.common', version: emfVersion
+-  compile group: 'org.eclipse.emf', name: 'org.eclipse.emf.ecore.xmi', version: emfVersion
+-  compile group: 'org.eclipse.emf', name: 'org.eclipse.emf.ecore', version: emfVersion
++  implementation project(':trainbenchmark-tool')
++  implementation project(':trainbenchmark-format-emf')
++  implementation project(':trainbenchmark-generator')
++  implementation group: 'org.eclipse.emf', name: 'org.eclipse.emf.common', version: emfVersion
++  implementation group: 'org.eclipse.emf', name: 'org.eclipse.emf.ecore.xmi', version: emfVersion
++  implementation group: 'org.eclipse.emf', name: 'org.eclipse.emf.ecore', version: emfVersion
+ }
+diff --git a/trainbenchmark-generator-graph-cypher/build.gradle b/trainbenchmark-generator-graph-cypher/build.gradle
+index 7971cb8..fdc33e4 100644
+--- a/trainbenchmark-generator-graph-cypher/build.gradle
++++ b/trainbenchmark-generator-graph-cypher/build.gradle
+@@ -1,11 +1,11 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.generator.cypher.CypherGeneratorMain' }
+ }
+ 
+ dependencies {
+-  compile project(':trainbenchmark-generator')
+-  //compile project(':trainbenchmark-format-graph-neo4j')
++  implementation project(':trainbenchmark-generator')
++  //implementation project(':trainbenchmark-format-graph-neo4j')
+ }
+diff --git a/trainbenchmark-generator-graph-neo4j/build.gradle b/trainbenchmark-generator-graph-neo4j/build.gradle
+index 6528fd5..d1dc8da 100644
+--- a/trainbenchmark-generator-graph-neo4j/build.gradle
++++ b/trainbenchmark-generator-graph-neo4j/build.gradle
+@@ -1,13 +1,13 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	mergeServiceFiles()
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.generator.graph.neo4j.Neo4jGraphGeneratorMain' }
+ }
+ 
+ dependencies {
+-	compile group: 'commons-io', name: 'commons-io', version: commonsIoVersion
+-	compile project(':trainbenchmark-generator')
+-	compile project(':trainbenchmark-format-graph-neo4j')
++	implementation group: 'commons-io', name: 'commons-io', version: commonsIoVersion
++	implementation project(':trainbenchmark-generator')
++	implementation project(':trainbenchmark-format-graph-neo4j')
+ }
+diff --git a/trainbenchmark-generator-graph-tinkerpop/build.gradle b/trainbenchmark-generator-graph-tinkerpop/build.gradle
+index 8aa8505..1d7e33c 100644
+--- a/trainbenchmark-generator-graph-tinkerpop/build.gradle
++++ b/trainbenchmark-generator-graph-tinkerpop/build.gradle
+@@ -1,12 +1,12 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.generator.graph.tinkerpop.TinkerGraphGeneratorMain' }
+ }
+ 
+ dependencies {
+-  compile project(':trainbenchmark-generator')
+-  compile group: 'org.apache.tinkerpop', name: 'tinkergraph-gremlin', version: tinkerGraphVersion
+-  compile group: 'org.slf4j', name: 'slf4j-nop', version: slf4jVersion
++  implementation project(':trainbenchmark-generator')
++  implementation group: 'org.apache.tinkerpop', name: 'tinkergraph-gremlin', version: tinkerGraphVersion
++  implementation group: 'org.slf4j', name: 'slf4j-nop', version: slf4jVersion
+ }
+diff --git a/trainbenchmark-generator-rdf/build.gradle b/trainbenchmark-generator-rdf/build.gradle
+index 6e56cb9..3f69cec 100644
+--- a/trainbenchmark-generator-rdf/build.gradle
++++ b/trainbenchmark-generator-rdf/build.gradle
+@@ -1,18 +1,18 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.generator.rdf.RdfGeneratorMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-generator')
+-	compile project(':trainbenchmark-format-rdf')
+-	compile group: 'org.slf4j', name: 'slf4j-nop', version: slf4jVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-model', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-repository-sail', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-sail-memory', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-repository-contextaware', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-rio-rdfxml', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-rio-turtle', version: sesameVersion
++	implementation project(':trainbenchmark-generator')
++	implementation project(':trainbenchmark-format-rdf')
++	implementation group: 'org.slf4j', name: 'slf4j-nop', version: slf4jVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-model', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-repository-sail', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-sail-memory', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-repository-contextaware', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-rio-rdfxml', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-rio-turtle', version: sesameVersion
+ }
+diff --git a/trainbenchmark-generator-sql/build.gradle b/trainbenchmark-generator-sql/build.gradle
+index 6030984..94aa1ce 100644
+--- a/trainbenchmark-generator-sql/build.gradle
++++ b/trainbenchmark-generator-sql/build.gradle
+@@ -1,11 +1,11 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.generator.sql.SqlGeneratorMain' }
+ }
+ 
+ dependencies {
+-  compile project(':trainbenchmark-generator')
+-  compile project(':trainbenchmark-format-sql')
++  implementation project(':trainbenchmark-generator')
++  implementation project(':trainbenchmark-format-sql')
+ }
+diff --git a/trainbenchmark-generator/build.gradle b/trainbenchmark-generator/build.gradle
+index b95de9c..6853814 100644
+--- a/trainbenchmark-generator/build.gradle
++++ b/trainbenchmark-generator/build.gradle
+@@ -1,5 +1,5 @@
+ dependencies {
+-	compile project(':trainbenchmark-config')
+-	compile group: 'org.apache.commons', name: 'commons-exec', version: commonsExecVersion
+-	compile group: 'junit', name: 'junit', version: junitVersion
++	implementation project(':trainbenchmark-config')
++	implementation group: 'org.apache.commons', name: 'commons-exec', version: commonsExecVersion
++	implementation group: 'junit', name: 'junit', version: junitVersion
+ }
+diff --git a/trainbenchmark-scripts/build.gradle b/trainbenchmark-scripts/build.gradle
+index 9dedfbb..f1dcac2 100644
+--- a/trainbenchmark-scripts/build.gradle
++++ b/trainbenchmark-scripts/build.gradle
+@@ -1,21 +1,21 @@
+ apply plugin: 'groovy'
+ 
+ dependencies {
+-	compile localGroovy()
+-	compile project(':trainbenchmark-generator')
+-	compile project(':trainbenchmark-generator-emf')
+-	compile project(':trainbenchmark-generator-graph-neo4j')
+-	compile project(':trainbenchmark-generator-graph-tinkerpop')
+-	compile project(':trainbenchmark-generator-rdf')
+-	compile project(':trainbenchmark-generator-sql')
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-tool-emfapi')
+-	compile project(':trainbenchmark-tool-jena')
+-	compile project(':trainbenchmark-tool-mysql')
+-	compile project(':trainbenchmark-tool-neo4j')
+-	compile project(':trainbenchmark-tool-sqlite')
+-	compile project(':trainbenchmark-tool-tinkergraph')
+-	compile project(':trainbenchmark-tool-viatra')
++	implementation localGroovy()
++	implementation project(':trainbenchmark-generator')
++	implementation project(':trainbenchmark-generator-emf')
++	implementation project(':trainbenchmark-generator-graph-neo4j')
++	implementation project(':trainbenchmark-generator-graph-tinkerpop')
++	implementation project(':trainbenchmark-generator-rdf')
++	implementation project(':trainbenchmark-generator-sql')
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-tool-emfapi')
++	implementation project(':trainbenchmark-tool-jena')
++	implementation project(':trainbenchmark-tool-mysql')
++	implementation project(':trainbenchmark-tool-neo4j')
++	implementation project(':trainbenchmark-tool-sqlite')
++	implementation project(':trainbenchmark-tool-tinkergraph')
++	implementation project(':trainbenchmark-tool-viatra')
+ }
+ 
+ sourceSets {
+diff --git a/trainbenchmark-tool-emf/build.gradle b/trainbenchmark-tool-emf/build.gradle
+index bd4d6c0..072911d 100644
+--- a/trainbenchmark-tool-emf/build.gradle
++++ b/trainbenchmark-tool-emf/build.gradle
+@@ -1,4 +1,4 @@
+ dependencies {
+-  compile project(':trainbenchmark-tool')
+-  compile project(':trainbenchmark-format-emf')
++  implementation project(':trainbenchmark-tool')
++  implementation project(':trainbenchmark-format-emf')
+ }
+diff --git a/trainbenchmark-tool-emfapi/build.gradle b/trainbenchmark-tool-emfapi/build.gradle
+index 0d0ff9c..a308d96 100644
+--- a/trainbenchmark-tool-emfapi/build.gradle
++++ b/trainbenchmark-tool-emfapi/build.gradle
+@@ -1,10 +1,10 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.emfapi.EmfApiBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool-emf')
++	implementation project(':trainbenchmark-tool-emf')
+ }
+diff --git a/trainbenchmark-tool-ingraph/build.gradle b/trainbenchmark-tool-ingraph/build.gradle
+index cd73910..89599db 100644
+--- a/trainbenchmark-tool-ingraph/build.gradle
++++ b/trainbenchmark-tool-ingraph/build.gradle
+@@ -1,7 +1,7 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.ingraph.IngraphBenchmarkMain' }
+ }
+ 
+@@ -11,8 +11,8 @@ repositories {
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-tool-ingraph-query-plans')
+-	compile group: 'ingraph', name: 'ingraph-ire', version: ingraphVersion
+-	compile 'com.github.jbellis:jamm:0.3.1'
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-tool-ingraph-query-plans')
++	implementation group: 'ingraph', name: 'ingraph-ire', version: ingraphVersion
++	implementation 'com.github.jbellis:jamm:0.3.1'
+ }
+diff --git a/trainbenchmark-tool-janusgraph/build.gradle b/trainbenchmark-tool-janusgraph/build.gradle
+index 9ebd457..dd6019c 100644
+--- a/trainbenchmark-tool-janusgraph/build.gradle
++++ b/trainbenchmark-tool-janusgraph/build.gradle
+@@ -1,13 +1,13 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.janusgraph.JanusGraphBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool-tinkergraph')
+-	compile group: 'org.apache.tinkerpop', name: 'gremlin-server', version: tinkerGraphVersion
+-	compile group: 'org.janusgraph', name: 'janusgraph-core', version: janusGraph
+-//	compile group: 'org.janusgraph', name: 'janusgraph-berkeleyje', version: janusGraph
++	implementation project(':trainbenchmark-tool-tinkergraph')
++	implementation group: 'org.apache.tinkerpop', name: 'gremlin-server', version: tinkerGraphVersion
++	implementation group: 'org.janusgraph', name: 'janusgraph-core', version: janusGraph
++//	implementation group: 'org.janusgraph', name: 'janusgraph-berkeleyje', version: janusGraph
+ }
+diff --git a/trainbenchmark-tool-jena/build.gradle b/trainbenchmark-tool-jena/build.gradle
+index 4a3cb0f..e73673d 100644
+--- a/trainbenchmark-tool-jena/build.gradle
++++ b/trainbenchmark-tool-jena/build.gradle
+@@ -1,12 +1,12 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.jena.JenaBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-tool-rdf')
+-	compile group: 'org.apache.jena', name: 'jena-querybuilder', version: jenaVersion
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-tool-rdf')
++	implementation group: 'org.apache.jena', name: 'jena-querybuilder', version: jenaVersion
+ }
+diff --git a/trainbenchmark-tool-mysql/build.gradle b/trainbenchmark-tool-mysql/build.gradle
+index 25666d4..d00ee0e 100644
+--- a/trainbenchmark-tool-mysql/build.gradle
++++ b/trainbenchmark-tool-mysql/build.gradle
+@@ -1,12 +1,12 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.mysql.MySqlBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-tool-sql')
+-	compile group: 'mysql', name: 'mysql-connector-java', version: mySqlConnectorVersion
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-tool-sql')
++	implementation group: 'mysql', name: 'mysql-connector-java', version: mySqlConnectorVersion
+ }
+diff --git a/trainbenchmark-tool-neo4j/build.gradle b/trainbenchmark-tool-neo4j/build.gradle
+index ef2c5fa..8346da4 100644
+--- a/trainbenchmark-tool-neo4j/build.gradle
++++ b/trainbenchmark-tool-neo4j/build.gradle
+@@ -1,12 +1,12 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	mergeServiceFiles()
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.neo4j.Neo4jBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-format-graph-neo4j')
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-format-graph-neo4j')
+ }
+diff --git a/trainbenchmark-tool-orientdb/build.gradle b/trainbenchmark-tool-orientdb/build.gradle
+index 23bba61..cbac84e 100644
+--- a/trainbenchmark-tool-orientdb/build.gradle
++++ b/trainbenchmark-tool-orientdb/build.gradle
+@@ -1,11 +1,11 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.orientdb.OrientDbGraphBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool-tinkergraph')
+-	compile group: 'com.orientechnologies', name: 'orientdb-gremlin', version: orientDbVersion
++	implementation project(':trainbenchmark-tool-tinkergraph')
++	implementation group: 'com.orientechnologies', name: 'orientdb-gremlin', version: orientDbVersion
+ }
+diff --git a/trainbenchmark-tool-rdf/build.gradle b/trainbenchmark-tool-rdf/build.gradle
+index b7ae3f4..a442509 100644
+--- a/trainbenchmark-tool-rdf/build.gradle
++++ b/trainbenchmark-tool-rdf/build.gradle
+@@ -1,4 +1,4 @@
+ dependencies {
+-  compile project(':trainbenchmark-tool')
+-  compile project(':trainbenchmark-format-rdf')
++  implementation project(':trainbenchmark-tool')
++  implementation project(':trainbenchmark-format-rdf')
+ }
+diff --git a/trainbenchmark-tool-sesame/build.gradle b/trainbenchmark-tool-sesame/build.gradle
+index 24e62a9..e442e83 100644
+--- a/trainbenchmark-tool-sesame/build.gradle
++++ b/trainbenchmark-tool-sesame/build.gradle
+@@ -1,18 +1,18 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.sesame.SesameBenchmarkMain' }
+ 	mergeServiceFiles()
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool-rdf')
+-	compile group: 'org.openrdf.sesame', name: 'sesame-model', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-repository-sail', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-runtime', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-sail-memory', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-repository-contextaware', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-rio-rdfxml', version: sesameVersion
+-	compile group: 'org.openrdf.sesame', name: 'sesame-rio-turtle', version: sesameVersion
++	implementation project(':trainbenchmark-tool-rdf')
++	implementation group: 'org.openrdf.sesame', name: 'sesame-model', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-repository-sail', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-runtime', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-sail-memory', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-repository-contextaware', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-rio-rdfxml', version: sesameVersion
++	implementation group: 'org.openrdf.sesame', name: 'sesame-rio-turtle', version: sesameVersion
+ }
+diff --git a/trainbenchmark-tool-sql/build.gradle b/trainbenchmark-tool-sql/build.gradle
+index 20c94f3..4a7a286 100644
+--- a/trainbenchmark-tool-sql/build.gradle
++++ b/trainbenchmark-tool-sql/build.gradle
+@@ -1,4 +1,4 @@
+ dependencies {
+-  compile project(':trainbenchmark-tool')
+-  compile project(':trainbenchmark-format-sql')
++  implementation project(':trainbenchmark-tool')
++  implementation project(':trainbenchmark-format-sql')
+ }
+diff --git a/trainbenchmark-tool-sqlite/build.gradle b/trainbenchmark-tool-sqlite/build.gradle
+index c0c2b62..817808b 100644
+--- a/trainbenchmark-tool-sqlite/build.gradle
++++ b/trainbenchmark-tool-sqlite/build.gradle
+@@ -1,12 +1,12 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.sqlite.SQLiteBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile project(':trainbenchmark-tool-sql')
+-	compile group: 'org.xerial', name: 'sqlite-jdbc', version: sqliteVersion
++	implementation project(':trainbenchmark-tool')
++	implementation project(':trainbenchmark-tool-sql')
++	implementation group: 'org.xerial', name: 'sqlite-jdbc', version: sqliteVersion
+ }
+diff --git a/trainbenchmark-tool-tinkergraph/build.gradle b/trainbenchmark-tool-tinkergraph/build.gradle
+index e2a124e..21dab7b 100644
+--- a/trainbenchmark-tool-tinkergraph/build.gradle
++++ b/trainbenchmark-tool-tinkergraph/build.gradle
+@@ -1,14 +1,14 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.tinkergraph.TinkerGraphBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool')
+-	compile group: 'org.apache.tinkerpop', name: 'tinkergraph-gremlin', version: tinkerGraphVersion
+-	compile group: 'org.apache.tinkerpop', name: 'gremlin-core', version: tinkerGraphVersion
+-	compile group: 'org.apache.tinkerpop', name: 'gremlin-groovy', version: tinkerGraphVersion
+-	compile group: 'org.slf4j', name: 'slf4j-nop', version: slf4jVersion
++	implementation project(':trainbenchmark-tool')
++	implementation group: 'org.apache.tinkerpop', name: 'tinkergraph-gremlin', version: tinkerGraphVersion
++	implementation group: 'org.apache.tinkerpop', name: 'gremlin-core', version: tinkerGraphVersion
++	implementation group: 'org.apache.tinkerpop', name: 'gremlin-groovy', version: tinkerGraphVersion
++	implementation group: 'org.slf4j', name: 'slf4j-nop', version: slf4jVersion
+ }
+diff --git a/trainbenchmark-tool-viatra-patterns/.classpath b/trainbenchmark-tool-viatra-patterns/.classpath
+index 678ebd2..842e982 100644
+--- a/trainbenchmark-tool-viatra-patterns/.classpath
++++ b/trainbenchmark-tool-viatra-patterns/.classpath
+@@ -1,8 +1,23 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+ <classpath>
+-	<classpathentry kind="src" path="src"/>
+-	<classpathentry kind="src" path="src-gen"/>
++	<classpathentry kind="src" output="bin/main" path="src-gen">
++		<attributes>
++			<attribute name="gradle_scope" value="main"/>
++			<attribute name="gradle_used_by_scope" value="main,test"/>
++		</attributes>
++	</classpathentry>
++	<classpathentry kind="src" output="bin/main" path="src">
++		<attributes>
++			<attribute name="gradle_scope" value="main"/>
++			<attribute name="gradle_used_by_scope" value="main,test"/>
++		</attributes>
++	</classpathentry>
+ 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8/"/>
+ 	<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
+-	<classpathentry kind="output" path="bin"/>
++	<classpathentry kind="src" path="/trainbenchmark-format-emf-model">
++		<attributes>
++			<attribute name="gradle.buildServer" value="true"/>
++		</attributes>
++	</classpathentry>
++	<classpathentry kind="output" path="bin/default"/>
+ </classpath>
+diff --git a/trainbenchmark-tool-viatra-patterns/.project b/trainbenchmark-tool-viatra-patterns/.project
+index 9424c8a..ebffc74 100644
+--- a/trainbenchmark-tool-viatra-patterns/.project
++++ b/trainbenchmark-tool-viatra-patterns/.project
+@@ -43,4 +43,15 @@
+ 		<nature>org.eclipse.viatra.query.projectnature</nature>
+ 		<nature>org.eclipse.pde.PluginNature</nature>
+ 	</natures>
++	<filteredResources>
++		<filter>
++			<id>1774181979313</id>
++			<name></name>
++			<type>30</type>
++			<matcher>
++				<id>org.eclipse.core.resources.regexFilterMatcher</id>
++				<arguments>node_modules|\.git|__CREATED_BY_JAVA_LANGUAGE_SERVER__</arguments>
++			</matcher>
++		</filter>
++	</filteredResources>
+ </projectDescription>
+diff --git a/trainbenchmark-tool-viatra-patterns/build.gradle b/trainbenchmark-tool-viatra-patterns/build.gradle
+index 08d6b60..7b5fab1 100644
+--- a/trainbenchmark-tool-viatra-patterns/build.gradle
++++ b/trainbenchmark-tool-viatra-patterns/build.gradle
+@@ -1,8 +1,8 @@
+ dependencies {
+-	compile group: 'log4j', name: 'log4j', version: '1.2.17'
+-	compile group: 'org.eclipse.viatra', name: 'viatra-query-runtime', version: viatraVersion
+-	compile group: 'org.eclipse.xtext', name: 'org.eclipse.xtext.xbase.lib', version: '2.10.0'
+-	compile project(':trainbenchmark-format-emf-model')
++	implementation group: 'log4j', name: 'log4j', version: '1.2.17'
++	implementation group: 'org.eclipse.viatra', name: 'viatra-query-runtime', version: viatraVersion
++	implementation group: 'org.eclipse.xtext', name: 'org.eclipse.xtext.xbase.lib', version: '2.10.0'
++	implementation project(':trainbenchmark-format-emf-model')
+ }
+ 
+ sourceSets {
+diff --git a/trainbenchmark-tool-viatra/build.gradle b/trainbenchmark-tool-viatra/build.gradle
+index 9c6b323..5dfa79e 100644
+--- a/trainbenchmark-tool-viatra/build.gradle
++++ b/trainbenchmark-tool-viatra/build.gradle
+@@ -1,13 +1,13 @@
+ apply plugin: 'com.github.johnrengelman.shadow'
+ 
+ shadowJar {
+-	classifier = 'fat'
++archiveClassifier = 'fat'
+ 	manifest { attributes 'Main-Class': 'hu.bme.mit.trainbenchmark.benchmark.viatra.ViatraBenchmarkMain' }
+ }
+ 
+ dependencies {
+-	compile project(':trainbenchmark-tool-viatra-patterns')
+-	compile project(':trainbenchmark-tool-emf')
+-	compile project(':trainbenchmark-format-emf')
+-	compile project(':trainbenchmark-format-emf-model')
++	implementation project(':trainbenchmark-tool-viatra-patterns')
++	implementation project(':trainbenchmark-tool-emf')
++	implementation project(':trainbenchmark-format-emf')
++	implementation project(':trainbenchmark-format-emf-model')
+ }
+diff --git a/trainbenchmark-tool/build.gradle b/trainbenchmark-tool/build.gradle
+index b1acbfc..891ccb5 100644
+--- a/trainbenchmark-tool/build.gradle
++++ b/trainbenchmark-tool/build.gradle
+@@ -1,8 +1,8 @@
+ dependencies {
+-	compile project(':trainbenchmark-config')
+-	compile group: 'commons-io', name: 'commons-io', version: commonsIoVersion
+-	compile group: 'org.apache.commons', name: 'commons-exec', version: commonsExecVersion
+-	compile group: 'junit', name: 'junit', version: junitVersion
+-	compile group: 'org.hamcrest', name: 'hamcrest-junit', version: '1.0.0.0'
+-	compile group: 'in.ashwanthkumar', name: 'slack-java-webhook', version: '0.0.6'
++	implementation project(':trainbenchmark-config')
++	implementation group: 'commons-io', name: 'commons-io', version: commonsIoVersion
++	implementation group: 'org.apache.commons', name: 'commons-exec', version: commonsExecVersion
++	implementation group: 'junit', name: 'junit', version: junitVersion
++	implementation group: 'org.hamcrest', name: 'hamcrest-junit', version: '1.0.0.0'
++	implementation group: 'in.ashwanthkumar', name: 'slack-java-webhook', version: '0.0.6'
+ }

@@ -1,0 +1,50 @@
+{
+  "selection": {
+    "rank": 2,
+    "metric": "xml_element_count (tie-breakers: attribute_count, file_size_bytes)",
+    "element_count": 3743,
+    "attribute_count": 9022,
+    "file_size_bytes": 341506
+  },
+  "modelset_db": {
+    "dataset_db": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/datasets/dataset.ecore/data/ecore.db",
+    "model_id": "repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore",
+    "model_row": {
+      "id": "repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore",
+      "repo": "repo-ecore-all",
+      "filename": "data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore"
+    },
+    "metadata_raw": "category: html, tags: datastructure, type: datastructure",
+    "metadata_json": {
+      "type": [
+        "datastructure"
+      ],
+      "category": [
+        "html"
+      ],
+      "tags": [
+        "datastructure"
+      ]
+    },
+    "repositories_table_count": 0,
+    "source_repository_url": null,
+    "source_repository_note": "No per-model repository URL available in repositories table of this release (count=0)."
+  },
+  "metamodel": {
+    "kind": "Ecore self-describing metamodel",
+    "ecore_namespace": "http://www.eclipse.org/emf/2002/Ecore",
+    "model_nsURI": "http://automotive-his.de/200706/rif-xhtml",
+    "root_package_name": "xhtml",
+    "note": "Each selected file is itself an Ecore metamodel instance (EPackage definitions)."
+  },
+  "copied_artifacts": {
+    "raw_model_ecore": "/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/02_xhtml/xhtml.ecore",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/02_xhtml/xhtml.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset-selected-top3-ecore-complex-with-source/models/02_xhtml/xhtml.json"
+  },
+  "original_paths": {
+    "raw_model_ecore": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/raw-data/repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore",
+    "text_artifact": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/txt/repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore/xhtml.txt",
+    "graph_artifact_json": "/data2/projects/ecorefs/eval/datasets/modelset/release/modelset/graph/repo-ecore-all/data/tue-mdse/ocl-dataset/dataset/repos/damenac/puzzle/plugins/fr.inria.diverse.puzzle.metrics/testdata/xhtml.ecore/xhtml.json"
+  }
+}

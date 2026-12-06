@@ -1,0 +1,104 @@
+Starting a Gradle Daemon, 1 busy and 1 incompatible Daemons could not be reused, use --status for details
+
+> Task :tasks
+
+------------------------------------------------------------
+All tasks runnable from root project
+------------------------------------------------------------
+
+Build tasks
+-----------
+assemble - Assembles the outputs of this project.
+build - Assembles and tests this project.
+buildDependents - Assembles and tests this project and all projects that depend on it.
+buildNeeded - Assembles and tests this project and all projects it depends on.
+classes - Assembles main classes.
+clean - Deletes the build directory.
+jar - Assembles a jar archive containing the main classes.
+testClasses - Assembles test classes.
+
+Build Setup tasks
+-----------------
+init - Initializes a new Gradle build.
+wrapper - Generates Gradle wrapper files.
+
+Documentation tasks
+-------------------
+groovydoc - Generates Groovydoc API documentation for the main source code.
+javadoc - Generates Javadoc API documentation for the main source code.
+
+Gretty tasks
+------------
+appAfterIntegrationTest - Stops server after integration test.
+appBeforeIntegrationTest - Starts server before integration test.
+appRestart - Sends 'restart' command to a running server.
+appRun - Starts web-app inplace, in interactive mode.
+appRunDebug - Starts web-app inplace, in debug and interactive mode.
+appStart - Starts web-app inplace (stopped by 'appStop').
+appStartDebug - Starts web-app inplace, in debug mode (stopped by 'appStop').
+appStop - Sends 'stop' command to a running server.
+archiveAllProducts - Archives all configured gretty products.
+archiveProduct - Archives gretty product.
+buildAllProducts - Builds all configured gretty products.
+buildProduct - Builds gretty product.
+createInplaceWebAppFolder - Creates directory ${buildDir}/inplaceWebapp
+farmAfterIntegrationTest - Stops default farm after integration test.
+farmBeforeIntegrationTest - Starts default farm before integration test.
+farmIntegrationTest - Runs integration tests on default farm web-apps.
+farmRestart - Sends 'restart' command to a running default farm.
+farmRun - Starts default farm inplace, in interactive mode.
+farmRunDebug - Starts default farm inplace, in debug and in interactive mode.
+farmRunWar - Starts default farm on WAR-files, in interactive mode.
+farmRunWarDebug - Starts default farm on WAR-files, in debug and in interactive mode.
+farmStart - Starts default farm inplace (stopped by 'farmStop').
+farmStartDebug - Starts default farm inplace, in debug mode (stopped by 'farmStop').
+farmStartWar - Starts default farm on WAR-files (stopped by 'farmStop').
+farmStartWarDebug - Starts default farm on WAR-files, in debug (stopped by 'farmStop').
+farmStop - Sends 'stop' command to a running default farm.
+jettyRestart - Sends 'restart' command to a running server.
+jettyRun - Starts web-app inplace, in interactive mode.
+jettyRunDebug - Starts web-app inplace, in debug and interactive mode.
+jettyStart - Starts web-app inplace (stopped by 'jettyStop').
+jettyStartDebug - Starts web-app inplace, in debug mode (stopped by 'jettyStop').
+jettyStop - Sends 'stop' command to a running server.
+prepareArchiveWebApp - Prepares war web-app
+prepareInplaceWebApp - Prepares inplace web-app
+prepareInplaceWebAppClasses - Compiles classes of this web-app and all overlays (if any)
+prepareInplaceWebAppFolder - Copies webAppDir of this web-app and all overlays (if any) to ${buildDir}/inplaceWebapp
+showClassPath - Shows classpath information
+tomcatRestart - Sends 'restart' command to a running server.
+tomcatRun - Starts web-app inplace, in interactive mode.
+tomcatRunDebug - Starts web-app inplace, in debug and interactive mode.
+tomcatStart - Starts web-app inplace (stopped by 'tomcatStop').
+tomcatStartDebug - Starts web-app inplace, in debug mode (stopped by 'tomcatStop').
+tomcatStop - Sends 'stop' command to a running server.
+
+Help tasks
+----------
+buildEnvironment - Displays all buildscript dependencies declared in root project 'trainbenchmark'.
+components - Displays the components produced by root project 'trainbenchmark'. [incubating]
+dependencies - Displays all dependencies declared in root project 'trainbenchmark'.
+dependencyInsight - Displays the insight into a specific dependency in root project 'trainbenchmark'.
+dependentComponents - Displays the dependent components of components in root project 'trainbenchmark'. [incubating]
+help - Displays a help message.
+model - Displays the configuration model of root project 'trainbenchmark'. [incubating]
+projects - Displays the sub-projects of root project 'trainbenchmark'.
+properties - Displays the properties of root project 'trainbenchmark'.
+tasks - Displays the tasks runnable from root project 'trainbenchmark' (some of the displayed tasks may belong to subprojects).
+
+Shadow tasks
+------------
+knows - Do you know who knows?
+shadowJar - Create a combined JAR of project and runtime dependencies
+
+Verification tasks
+------------------
+check - Runs all checks.
+test - Runs the unit tests.
+
+To see all tasks and more detail, run gradlew tasks --all
+
+To see more detail about a task, run gradlew help --task <task>
+
+BUILD SUCCESSFUL in 8s
+1 actionable task: 1 executed
